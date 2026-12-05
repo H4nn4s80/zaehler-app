@@ -1801,6 +1801,7 @@ const I18N_V38 = {
 };
 for (const l of Object.keys(I18N_V38)) Object.assign(I18N[l], I18N_V38[l]);
 </script>
+<script src="./version.js"></script>
 <script>
 (() => {
 'use strict';
@@ -1815,7 +1816,7 @@ for (const l of Object.keys(I18N_V38)) Object.assign(I18N[l], I18N_V38[l]);
    ========================================================================= */
 const KEY = 'zaehler-v1';
 const VERSION = 1;               // Datenformat (Backup) – bleibt 1
-const APP_BUILD = 22, APP_VERSION = '3.10', APP_DATE = '2026-11-04'; // APP_VERSION = sichtbare Version (Daten-Menü, Hannes' Zählung 3, 3.1, …); APP_BUILD = interne fortlaufende Build-Nummer
+const APP_BUILD = ZAEHLER_RELEASE.build, APP_VERSION = ZAEHLER_RELEASE.version, APP_DATE = ZAEHLER_RELEASE.date;
 const COLORS = ['#ff9500', '#ff3b30', '#ff2d55', '#af52de', '#5856d6', '#007aff', '#32ade6', '#00c7be', '#34c759', '#a2845e', '#8e8e93'];
 /* Version 3b: Vorlagen für neue Zähler (Name/Hinweis übersetzt über tpl_<k> / tplh_<k>) */
 const TEMPLATES = [
