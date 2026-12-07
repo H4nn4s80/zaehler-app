@@ -172,6 +172,18 @@ function check(html) {
       if (extra.length) errors.push(`${lang} hat in I18N zusätzlich: ${extra.slice(0, 8).join(', ')}. Dieselben Schlüssel in jeder Sprache.`);
     }
   }
+  // Legacy-Diagnose und Schlüsselparität bleiben unverändert. Erst das
+  // konsolidierte Wörterbuch wird gegen den App-Quelltext geprüft.
+  if (!errors.length) {
+    const { checkUsage } = require('./check-i18n-usage');
+    let parse;
+    try { ({ parse } = require('acorn')); }
+    catch (e) {
+      if (e.code !== 'MODULE_NOT_FOUND') throw e;
+      return ['check-i18n: Acorn fehlt. Zuerst npm ci ausführen.'];
+    }
+    errors.push(...checkUsage(html, parse, LANGS));
+  }
   return errors;
 }
 
@@ -204,4 +216,4 @@ if (require.main === module) {
   console.log(rev ? `check-i18n: ${rev.slice(0, 7)} in Ordnung` : 'check-i18n: in Ordnung');
 }
 
-module.exports = { readObject, langBlocks, LANGS, chunkOf };
+module.exports = { readObject, langBlocks, LANGS, chunkOf, check };
