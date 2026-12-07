@@ -1,0 +1,14 @@
+{
+  "name": "zaehler-app",
+  "private": true,
+  "scripts": {
+    "check:i18n": "node scripts/check-i18n.js",
+    "test:i18n": "node --test scripts/test-i18n.js"
+  },
+  "devDependencies": {
+    "acorn": "8.15.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
