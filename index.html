@@ -40,7 +40,7 @@
   /* Kopfzeile: 8 px tiefer (relativ -> übriges Layout unverändert), ganzzahlige Zeilenhöhe -> Text auf ganzen Pixeln */
   .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; position: relative; top: 8px; }
   h1 { font-size: 34px; margin: 4px 0 12px; letter-spacing: -0.6px; }
-  /* v8: Navigationsleiste wie iOS – 17 px Systemschrift, normal (400), Systemblau, ganzzahlige Zeilenhöhe, 44×44 Tippfläche, gedrückt = transparent */
+  /* Navigationsleiste wie iOS – 17 px Systemschrift, normal (400), Systemblau, ganzzahlige Zeilenhöhe, 44×44 Tippfläche, gedrückt = transparent */
   .iconbtn { border: 0; background: transparent; color: var(--accent); font: 400 17px/22px -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
     letter-spacing: -0.41px; min-height: 44px; min-width: 44px; padding: 0 8px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
     -webkit-tap-highlight-color: transparent; transition: opacity .3s ease-out; -webkit-font-smoothing: antialiased; }
@@ -179,7 +179,7 @@
   .ivs .btn { margin: 0; font-size: 15px; padding: 0 6px; }
   #sheet .ivs .btn.on { background: var(--accent); color: #fff; }
   .menu-sec { margin: 4px 0 12px; }
-  /* v7: Ziele, Diagramm, Erinnerungen, Anordnen */
+  /* Ziele, Diagramm, Erinnerungen, Anordnen */
   .goal { margin-top: 6px; }
   .goal .bar { margin-top: 0; }
   .goal-txt { display: block; font-size: 13px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -200,7 +200,7 @@
   #chart { display: block; width: 100%; height: auto; margin-top: 6px; }
   #chart text { font: 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: var(--muted); }
   #chart .val { fill: var(--ink); font-weight: 600; }
-  /* Version 3.3: Balken antippbar – ganze Spalte, kurzes Aufleuchten beim Drücken, markiert solange das Tagesblatt offen ist */
+  /* Balken antippbar – ganze Spalte, kurzes Aufleuchten beim Drücken, markiert solange das Tagesblatt offen ist */
   #chart, #yearGrid { -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
   #chart .bar-g { cursor: pointer; outline: none; }
   #chart text, #chart line { pointer-events: none; } /* Ziel-Linie/Beschriftung dürfen den Tipp nicht abfangen */
@@ -253,7 +253,7 @@
   .arr button:disabled { opacity: .3; }
   .arr .handle { background: transparent; font-size: 22px; color: var(--muted); touch-action: none; cursor: grab; }
   .tile.dragging { box-shadow: 0 8px 24px rgba(0,0,0,.18); outline: 2px solid var(--c); }
-  /* v7b: Kategorien, Minus/Mehrfach, Serien, Kosten */
+  /* Kategorien, Minus/Mehrfach, Serien, Kosten */
   .chips { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px 12px; padding: 2px 16px 4px; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
   .chips button { flex: none; border: 0; border-radius: 17px; min-height: 34px; padding: 0 14px; background: var(--card); color: var(--ink);
@@ -284,7 +284,7 @@
   .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 4px; }
   .themes .btn { margin: 0; font-size: 15px; padding: 0 4px; }
   #sheet .themes .btn.on { background: var(--accent); color: #fff; }
-  /* v7c: Suche, Archiv, Zeit messen, Fotos, Jahresrückblick */
+  /* Suche, Archiv, Zeit messen, Fotos, Jahresrückblick */
   .h1wrap { position: relative; }
   #searchBtn { position: absolute; right: -6px; top: 2px; font-size: 22px; }
   .search { position: relative; margin: 0 0 12px; }
@@ -358,21 +358,21 @@
   .rv-grid b { font-size: 16px; font-variant-numeric: tabular-nums; }
   .rv-hint { text-align: center; color: var(--muted); font-size: 13px; margin: 16px 0 0; }
   #rvYears { margin-bottom: 14px; }
-  /* v8: Wischen nach links (Aktionen wie in iOS Mail) */
+  /* Wischen nach links (Aktionen wie in iOS Mail) */
   .swipe { position: relative; border-radius: 18px; }
   .swipe > .tile, .swipe > .sw-front { position: relative; z-index: 1; touch-action: pan-y; }
   .swipe.sw-anim > .tile, .swipe.sw-anim > .sw-front { transition: transform .26s cubic-bezier(.2,.8,.2,1); }
   .sw-acts { position: absolute; top: 0; bottom: 0; right: 0; display: flex; border-radius: 0 18px 18px 0; overflow: hidden; visibility: hidden; }
   .swipe.sw-on > .sw-acts { visibility: visible; }
   .sw-row { border-radius: 12px; }
-  /* Version 3: Eintragszeilen wischen (Runde, Letzte Einträge, Verlauf, frühere Runden, Archiv) */
+  /* Eintragszeilen wischen (Runde, Letzte Einträge, Verlauf, frühere Runden, Archiv) */
   ol.rows li.sw-entry, .recent li.sw-entry { display: block; padding: 0; min-height: 0; border-radius: 0; }
   ol.rows li.sw-entry > .sw-front { display: flex; align-items: center; gap: 12px; padding: 0 12px 0 16px; min-height: inherit; }
   ol.rows li.sw-entry > .sw-front { min-height: 50px; } .past-rows li.sw-entry > .sw-front { min-height: 42px; }
   .swipe.sw-entry.sw-on > .sw-front { background: var(--card); }
   .recent li.sw-entry.sw-on > .sw-front { border-radius: 12px; }
   .sw-row > .sw-front { background: var(--card); }
-  /* Version 3b: Fällig, Vorlagen, Stärke, Sperre */
+  /* Fällig, Vorlagen, Stärke, Sperre */
   .due-box { margin: 2px 0 16px; padding: 10px 10px 8px 12px; border-radius: 24px; background: var(--glass-bg, var(--card)); box-shadow: var(--glass-hl, none), var(--glass-shadow, var(--shadow)); }
   .due-h { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 6px 4px 4px; }
   .due-h h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
@@ -418,7 +418,7 @@
   .tpl .tpl-e { font-size: 26px; line-height: 1.1; } .tpl b { font-size: 13px; font-weight: 600; line-height: 1.15; } .tpl small { font-size: 11px; color: var(--muted); line-height: 1.2; }
   .tpl.on { border-color: var(--c); box-shadow: 0 0 0 1.5px var(--c) inset, inset 0 1px 0 rgba(255,255,255,.45); background: color-mix(in srgb, var(--c) 16%, var(--card)); }
   .tpl:active { transform: scale(.97); }
-  /* Version 3.1: Versteck-Modus */
+  /* Versteck-Modus */
   .priv-bar { display: flex; align-items: center; gap: 8px; margin: 2px 0 14px; padding: 8px 8px 8px 14px; border-radius: 22px; font-size: 14px; line-height: 1.3;
     background: color-mix(in srgb, #5e5ce6 14%, var(--glass-bg, var(--card))); box-shadow: var(--glass-hl, none), var(--glass-shadow, var(--shadow)); }
   .priv-bar > span { flex: 1; min-width: 0; }
@@ -433,7 +433,7 @@
   .plus.veil-plus svg.lk { width: 26px; height: 26px; }
   .tile-hid { color: #5e5ce6; margin-right: 5px; } .tile-hid .eo { width: 17px; height: 17px; vertical-align: -2px; }
   .tile-hid small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-left: 3px; vertical-align: 1px; }
-  .tile.is-hid { outline: 2px dashed rgba(94,92,230,.55); outline-offset: -2px; } /* Version 3.2: versteckt, nur weil entsperrt sichtbar */
+  .tile.is-hid { outline: 2px dashed rgba(94,92,230,.55); outline-offset: -2px; } /* versteckt, nur weil entsperrt sichtbar */
   .state-card .st-veil .eo { width: 16px; height: 16px; vertical-align: -3px; color: #5e5ce6; }
   .state-card .st-btns { display: flex; gap: 8px; } .state-card .st-btns .btn { min-height: 38px; font-size: 15px; font-weight: 600; }
   .sw-col .btn .eo { width: 17px; height: 17px; vertical-align: -3px; }
@@ -575,8 +575,8 @@
   #toast { background: rgba(28,28,30,.72); -webkit-backdrop-filter: blur(24px) saturate(180%); backdrop-filter: blur(24px) saturate(180%);
     border-radius: 26px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), inset 0 0 0 .5px rgba(255,255,255,.10), 0 12px 30px -8px rgba(0,0,0,.4); }
   #toast button { border-radius: 18px; background: rgba(255,255,255,.16); }
-  /* Version 3: Wisch-Aktionen als schwebende, runde Liquid-Glass-Knöpfe (Kacheln, Eintragszeilen, Archiv-Liste).
-     Nur Verläufe + Schatten – kein backdrop-filter im Scroller (v10). --p = Wisch-Fortschritt 0…1 (vom Wischen per rAF gesetzt). */
+  /* Wisch-Aktionen als schwebende, runde Liquid-Glass-Knöpfe (Kacheln, Eintragszeilen, Archiv-Liste).
+     Nur Verläufe + Schatten – kein backdrop-filter im Scroller. --p = Wisch-Fortschritt 0…1 (vom Wischen per rAF gesetzt). */
   :root { --swg-red: linear-gradient(180deg, rgba(255,112,104,.96), rgba(236,46,38,.92));
     --swg-gray: linear-gradient(180deg, rgba(158,174,202,.95), rgba(100,117,150,.94));
     --swg-blue: linear-gradient(180deg, rgba(64,156,255,.96), rgba(0,104,230,.92));
@@ -627,7 +627,7 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   }
-  /* v8: Runterwischen zum Schließen (Griff, Seite folgt dem Finger, Startseite dahinter) */
+  /* Runterwischen zum Schließen (Griff, Seite folgt dem Finger, Startseite dahinter) */
   html { overscroll-behavior-y: none; }
   #sheet .box { overscroll-behavior: contain; }
   .grabber { display: block; width: 36px; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--muted) 55%, transparent); margin: 0 auto; pointer-events: none; }
@@ -762,9 +762,9 @@
   #sheet .box { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
 
   /* ================= v11: Überblick, Ring, letzte Einträge, Jahres-Raster, Limit, Feier ================= */
-  /* alles im Scroller: Glasfarbe ohne Weichzeichner (v10-Regel) */
+  /* alles im Scroller: Glasfarbe ohne Weichzeichner */
   #dPlus { position: relative; }
-  /* Version 3: Vibration wie ios-haptics (Stand Mai 2026): unsichtbares <label> über der ganzen Taste, der Switch selbst ist 1 px groß und
+  /* Vibration wie ios-haptics (Stand Mai 2026): unsichtbares <label> über der ganzen Taste, der Switch selbst ist 1 px groß und
      visibility:hidden – er liegt nie unter dem Finger (sonst behandelt WebKit den Touch als „Schalter ziehen“). Der echte Tipp landet auf dem Label,
      WebKit leitet ihn als vertrauenswürdigen Klick an den Switch weiter → iOS (ab 18) gibt den Schalter-Tick als Vibration aus. */
   .hap { position: absolute; inset: 0; z-index: 1; border-radius: inherit; background: transparent; cursor: pointer; touch-action: manipulation;
@@ -772,12 +772,12 @@
   .hap .hap-sw { position: absolute; left: 0; top: 0; width: 1px; height: 1px; margin: 0; padding: 0; visibility: hidden; }
   html.no-hap .hap { display: none; }
   .plus, .note-chips button { position: relative; }
-  /* Version 3.4: Getränke – Klein / Groß als zwei Glas-Tasten (Kachel: übereinander, Detail: nebeneinander, Fällig: zwei Pillen) */
+  /* Getränke – Klein / Groß als zwei Glas-Tasten (Kachel: übereinander, Detail: nebeneinander, Fällig: zwei Pillen) */
   .plus-pair { flex: none; display: flex; flex-direction: column; gap: 6px; margin: 8px; width: 84px; }
   .plus-pair .plus.sz { margin: 0; width: 100%; flex: 1 1 0; min-height: 46px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
     font-size: 17px; font-weight: 800; letter-spacing: 0; line-height: 1.05; border-radius: 16px; }
   .plus.sz b { font-weight: 800; } .plus.sz small, .dsz small { font-size: 12px; font-weight: 600; opacity: .88; }
-  /* Version 3.9: feste Farben je Größe (nicht je Zähler) – Klein = Himmelblau, Groß = Amber, als getöntes Liquid Glass mit dunkler (hell: heller) Schrift */
+  /* feste Farben je Größe (nicht je Zähler) – Klein = Himmelblau, Groß = Amber, als getöntes Liquid Glass mit dunkler (hell: heller) Schrift */
   :root { --sz-s: #4cc2ff; --sz-l: #ff9f43; --szi-s: #04466e; --szi-l: #7a3300; --sz-base: rgba(255,255,255,.55); --sz-mix: 46%; --sz-edge: rgba(255,255,255,.75); }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --szi-s: #b3e6ff; --szi-l: #ffd2a3; --sz-base: rgba(28,28,32,.55); --sz-mix: 40%; --sz-edge: rgba(255,255,255,.30); } }
   :root[data-theme="dark"] { --szi-s: #b3e6ff; --szi-l: #ffd2a3; --sz-base: rgba(28,28,32,.55); --sz-mix: 40%; --sz-edge: rgba(255,255,255,.30); }
@@ -805,7 +805,6 @@
   .tile-sub.tile-lit { color: var(--c); font-weight: 600; }
   .size-hint { display: flex; align-items: center; gap: 10px; margin: 2px 0 10px; padding: 10px 12px; border-radius: 16px; background: color-mix(in srgb, var(--c, #007aff) 12%, transparent); font-size: 14px; }
   .size-hint span { flex: 1; } .size-hint .btn { flex: none; min-height: 36px; padding: 0 14px; font-size: 14px; }
-  /* Version 3.5 */
   .size-box { padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--c, #007aff) 9%, transparent); box-shadow: inset 0 0 0 .5px color-mix(in srgb, var(--c, #007aff) 30%, transparent); }
   .size-box > .lbl { color: var(--ink); font-weight: 700; }
   .recent-more { display: block; width: 100%; margin-top: 6px; min-height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--accent); font: inherit; font-size: 15px; font-weight: 600; }
@@ -840,14 +839,14 @@
   .recent .rt { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .recent .rn { color: var(--muted); font-size: 14px; }
   .recent .rn.szt { font-size: 13px; margin-right: 0; }
-  /* Version 3.10: Klein / Groß auf der Kachel als eigene Zeile über die volle Breite, nebeneinander, gleich groß (≈ Höhe der +1-Taste) */
+  /* Klein / Groß auf der Kachel als eigene Zeile über die volle Breite, nebeneinander, gleich groß (≈ Höhe der +1-Taste) */
   .tile.has-sz { flex-wrap: wrap; }
   .tile.has-sz > .tile-main { flex: 1 1 0; }
   .tile.has-sz > .plus-pair { flex: 0 0 calc(100% - 24px); flex-direction: row; width: auto; height: 82px; gap: 10px; margin: 0 12px 12px; }
   .tile.has-sz > .plus-pair .plus.sz { flex: 1 1 0; min-height: 0; height: 100%; font-size: 22px; gap: 2px; border-radius: 24px; }
   .tile.has-sz > .plus-pair .plus.sz small { font-size: 14px; }
   .dsz { min-height: 82px; }
-  /* Version 3.9: Liquid Glass für alle Größen-Elemente – getönte Glasscheibe (Farbe + Weiß/Dunkel gemischt, halbtransparent), Unschärfe + Sättigung dahinter,
+  /* Liquid Glass für alle Größen-Elemente – getönte Glasscheibe (Farbe + Weiß/Dunkel gemischt, halbtransparent), Unschärfe + Sättigung dahinter,
      Glanzverlauf oben, helle Innenkante, weicher farbiger Schatten. Ohne backdrop-filter: kräftigere, fast deckende Tönung. */
   :is(.plus.sz-s, .plus.sz-l, .dsz-s, .dsz-l, .due-plus.sz[data-size], .szt.szt-s, .szt.szt-l, .sz-seg button.on[data-sz]) {
     background-color: color-mix(in srgb, var(--c) var(--sz-mix), var(--sz-base));
@@ -917,7 +916,7 @@
   </div>
 </main>
 
-<!-- v7c: Jahresrückblick -->
+<!-- Jahresrückblick -->
 <main id="review" hidden>
   <div class="top">
     <span class="grabber" aria-hidden="true"></span><button class="iconbtn nav-back" id="rvBack" type="button"><svg viewBox="0 0 12 21" aria-hidden="true" focusable="false"><path d="M10 1.75 1.75 10.5 10 19.25" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="back"></span></button>
@@ -3265,11 +3264,11 @@ const KEY = 'zaehler-v1';
 const VERSION = 1;               // Datenformat (Backup) – bleibt 1
 const APP_BUILD = ZAEHLER_RELEASE.build, APP_VERSION = ZAEHLER_RELEASE.version, APP_DATE = ZAEHLER_RELEASE.date;
 const COLORS = ['#ff9500', '#ff3b30', '#ff2d55', '#af52de', '#5856d6', '#007aff', '#32ade6', '#00c7be', '#34c759', '#a2845e', '#8e8e93'];
-/* Version 3b: Vorlagen für neue Zähler (Name/Hinweis übersetzt über tpl_<k> / tplh_<k>) */
+/* Vorlagen für neue Zähler (Name/Hinweis übersetzt über tpl_<k> / tplh_<k>) */
 const TEMPLATES = [
   { k: 'water', emoji: '💧', color: '#007aff', goal: { amount: 8, period: 'day' }, reset: 'day', sizes: { s: 0.25, l: 0.5 } },
   { k: 'coffee', emoji: '☕️', color: '#a2845e', goal: { amount: 3, period: 'day' }, goalType: 'limit', reset: 'day', sizes: { s: 0.2, l: 0.3 } },
-  { k: 'beer', emoji: '🍺', color: '#ff9500', sizes: { s: 0.33, l: 0.5 } }, // Version 3.4
+  { k: 'beer', emoji: '🍺', color: '#ff9500', sizes: { s: 0.33, l: 0.5 } },
   { k: 'sport', emoji: '🏃', color: '#34c759', goal: { amount: 3, period: 'week' }, reset: 'week' },
   { k: 'steps', emoji: '🚶', color: '#00c7be', step: 1000, goal: { amount: 8000, period: 'day' }, reset: 'day' },
   { k: 'smoke', emoji: '🚬', color: '#8e8e93', goal: { amount: 5, period: 'day' }, goalType: 'limit', reset: 'day' },
@@ -3379,8 +3378,8 @@ const toLocalInput = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.g
 const localDateNoon = ymd => { const [y, m, d] = ymd.split('-').map(Number); return new Date(y, m - 1, d, 12, 0, 0); };
 
 /* ---------- Speicher ---------- */
-const freshDb = () => ({ version: VERSION, counters: [], entries: [], settings: { onboarded: false, sizesAuto: true } }); // Version 3.5: sizesAuto = Getränke-Umstellung erledigt
-// Version 3.2: dbRaw = zuletzt gelesener/geschriebener Speicherstand. Beim Zurückkehren in die App wird db nur neu geladen,
+const freshDb = () => ({ version: VERSION, counters: [], entries: [], settings: { onboarded: false, sizesAuto: true } }); // sizesAuto = Getränke-Umstellung erledigt
+// dbRaw = zuletzt gelesener/geschriebener Speicherstand. Beim Zurückkehren in die App wird db nur neu geladen,
 // wenn sich der Speicher wirklich geändert hat (z. B. anderer Tab) – sonst bleibt es dasselbe Objekt.
 let dbRaw = null;
 let db = load();
@@ -3400,23 +3399,23 @@ function save() {
 }
 /* ---------- Abfragen ---------- */
 const counter = id => db.counters.find(c => c.id === id);
-/** Version 3.2: einzige Stelle für Sperren/Entsperren/Verstecken – holt den Zähler im Moment der Änderung per id frisch aus db
+/* * einzige Stelle für Sperren/Entsperren/Verstecken – holt den Zähler im Moment der Änderung per id frisch aus db
  *  (nie eine vor einem await oder in einem „Rückgängig“ gemerkte Kopie), speichert und zeichnet Start, Fällig, Suche und Detail neu. */
 function changeCounter(cid, fn) { const c = counter(cid); if (!c) return null; fn(c); save(); render(); return c; }
 const sortedCounters = () => [...db.counters].sort((a, b) => a.order - b.order);
 const byTime = (a, b) => (a.timestamp < b.timestamp ? -1 : a.timestamp > b.timestamp ? 1 : 0);
 const entriesOf = id => db.entries.filter(e => e.counterId === id).sort(byTime);
-/* ---------- v7b: Mengen, Schritt, Kategorie, Preis ---------- */
+/* Mengen, Schritt, Kategorie, Preis */
 function isPrice(v) { return typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 99999; }
 const RESETS = ['day', 'week', 'month'];
 const resetOf = c => (c && RESETS.includes(c.reset) ? c.reset : null);
 const isLocked = c => !!c && c.locked === true;
-/* Version 3.4: Getränke mit Größen. Zähler: sizes { s, l } in Litern (vorhanden = eingeschaltet).
+/* Getränke mit Größen. Zähler: sizes { s, l } in Litern (vorhanden = eingeschaltet).
    Eintrag: size 's' | 'l' und vol (Liter, beim Zählen festgehalten – spätere Änderungen am Zähler schreiben die Geschichte nicht um). */
 function isVol(v) { return typeof v === 'number' && Number.isFinite(v) && v >= 0.01 && v <= 10; }
 function sanitizeSizes(z) { return z && typeof z === 'object' && isVol(z.s) && isVol(z.l) ? { s: Math.round(z.s * 1000) / 1000, l: Math.round(z.l * 1000) / 1000 } : null; }
 const sizesOf = c => (c && c.type !== 'time' ? sanitizeSizes(c.sizes) : null);
-/* Version 3.5: Funktion statt const – wird schon beim Laden (normalizeDb, Getränke-Umstellung) gebraucht */
+/* Funktion statt const – wird schon beim Laden (normalizeDb, Getränke-Umstellung) gebraucht */
 function isDrinkLike(name, cat) { return /bier|beer|birra|cerveza|bi[eè]re|wasser|water|acqua|agua|\beau\b|kaffee|coffee|caff|caf[eé]|espresso|cappuccino|latte|saft|juice|succo|zumo|\bjus\b|wein|wine|vino|\bvin\b|cola|limo|schorle|\btee\b|\btea\b|\bt[èéh]+[eé]?\b|milch|milk|getränk|drink|bevand|bebida|boisson/i.test(String(name || '')) || /getränk|drink|bevand|bebida|boisson/i.test(String(cat || '')); }
 function drinkDefaults(name) {
   const n = String(name || '').toLowerCase();
@@ -3427,7 +3426,7 @@ function drinkDefaults(name) {
 }
 const fmtL = v => `${new Intl.NumberFormat(intlLocale(), { maximumFractionDigits: 2 }).format(v)} l`;
 const sizeName = k => t(k === 'l' ? 'sizeL' : 'sizeS');
-/** Version 3.10: Trinkglas-Symbol – Groß doppelt so hoch und breiter als Klein, beide stehen auf derselben Linie */
+/* * Trinkglas-Symbol – Groß doppelt so hoch und breiter als Klein, beide stehen auf derselben Linie */
 const glassSvg = k => `<svg class="glass glass-${k}" viewBox="0 0 20 30" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4.6 10.5h10.8l-.9 16.6a1.4 1.4 0 0 1-1.4 1.3H6.9a1.4 1.4 0 0 1-1.4-1.3z" fill="currentColor" opacity=".32"/><path d="M2.5 2.5h15l-1.6 25.6a1.6 1.6 0 0 1-1.6 1.4H5.7a1.6 1.6 0 0 1-1.6-1.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M4.5 7.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".7" vector-effect="non-scaling-stroke"/></svg>`;
 const sizeTxt = e => (e && (e.size === 's' || e.size === 'l') ? `${sizeName(e.size)}${isVol(e.vol) ? ' ' + fmtL(e.vol) : ''}` : '');
 const hasVols = list => list.some(e => isVol(e.vol));
@@ -3441,14 +3440,14 @@ const parseVol = str => { const x = String(str ?? '').trim().replace(/\s*l$/i, '
 const volInput = v => (isVol(v) ? new Intl.NumberFormat(intlLocale(), { maximumFractionDigits: 3, useGrouping: false }).format(v) : '');
 /** zuletzt benutzte Größe (für Notiz-Chips / Nachtragen ohne ausdrückliche Wahl) */
 const lastSize = (es, note = null) => { for (let i = es.length - 1; i >= 0; i--) { const e = es[i]; if ((e.size === 's' || e.size === 'l') && (note == null || (e.note || '').trim().toLocaleLowerCase() === note.toLocaleLowerCase())) return e.size; } return null; };
-/* Version 3.1: Versteck-Modus. hidden: true = unsichtbar (v3-„ausgeblendete“ Zähler sind damit automatisch unsichtbar), 'blur' = unscharf */
+/* Versteck-Modus. hidden: true = unsichtbar (v3-„ausgeblendete“ Zähler sind damit automatisch unsichtbar), 'blur' = unscharf */
 const hideOf = c => (!c ? null : c.hidden === true ? 'invisible' : c.hidden === 'blur' ? 'blur' : null);
 const isHidden = c => !!hideOf(c);
 let privOpen = false, privAct = 0; // nur im Speicher: Versteck-Modus für diese Sitzung entsperrt
 const veiled = c => !!hideOf(c) && !privOpen; // gerade verborgen (unsichtbar oder unscharf)
 const gone = c => veiled(c) && hideOf(c) === 'invisible'; // komplett unsichtbar
 function validAmount(a) { return Number.isInteger(a) && a !== 0 && Math.abs(a) <= 9999; }
-/* v7c: Zeit-Zähler – Einträge tragen eine Dauer in Sekunden; sie ist ihre „Menge“ (Summen, Ziele, Diagramm, Serien) */
+/* Zeit-Zähler – Einträge tragen eine Dauer in Sekunden; sie ist ihre „Menge“ (Summen, Ziele, Diagramm, Serien) */
 const MAX_DUR = 720 * 3600; // 30 Tage
 function validDuration(s) { return Number.isInteger(s) && s >= 1 && s <= 2592000; } // = MAX_DUR; Literal, weil normalizeDb schon beim Laden läuft
 const isTime = c => !!c && c.type === 'time';
@@ -3482,7 +3481,7 @@ function ledger(list, withUnits = false) {
   return { total: run, eff, runs, units };
 }
 /** Runden-Info abgeleitet aus Anzahl + Rundengröße */
-/** Version 3b: Einträge des laufenden Auto-Reset-Zeitraums (ohne Auto-Reset: alle) – Gerätezeit (Europe/Berlin) */
+/* * Einträge des laufenden Auto-Reset-Zeitraums (ohne Auto-Reset: alle) – Gerätezeit (Europe/Berlin) */
 function periodList(c, list) { const p = resetOf(c); if (!p) return list; const s0 = +PERIOD_START[p](new Date()); return list.filter(e => Date.parse(e.timestamp) >= s0); }
 function roundInfo(c, list) {
   // total = Gesamtstand (Verlauf, Statistik); cur = sichtbarer Stand (mit Auto-Reset nur der laufende Zeitraum). Runden zählen im sichtbaren Stand –
@@ -3512,7 +3511,7 @@ function countLabel(c, list) {
                  : { big: isTime(c) ? esc(fmtDur(r.cur)) : `${r.cur}`, sub: r.reset ? t('resetSub' + PKEY[r.reset]) : '', r };
 }
 
-/* ---------- v7: Ziele ---------- */
+/* Ziele */
 const GOAL_PERIODS = ['day', 'week', 'month', 'total'];
 /** Ziel prüfen: { amount: 1..9999, period } oder null (ungültige/alte Werte -> null) */
 function sanitizeGoal(g) {
@@ -3527,13 +3526,13 @@ function goalProgress(c, list, st = stats(list)) {
   const g = sanitizeGoal(c.goal); if (!g) return null;
   const cnt = { day: st.today, week: st.week, month: st.month, total: st.total }[g.period], need = goalTarget(c, g);
   const key = { day: 'goalDay', week: 'goalWeek', month: 'goalMonth', total: 'goalTotal' }[g.period];
-  const lim = c.goalType === 'limit', over = lim && cnt > need, near = lim && !over && cnt >= need * 0.8; // v11: Limit = weniger ist besser
+  const lim = c.goalType === 'limit', over = lim && cnt > need, near = lim && !over && cnt >= need * 0.8; // Limit = weniger ist besser
   return { count: cnt, amount: g.amount, period: g.period, pct: Math.min(100, Math.round(cnt / need * 100)), done: !lim && cnt >= need, limit: lim, over, near,
            text: t(key, { c: fmtVal(c, cnt), g: fmtVal(c, need) }) + (lim ? ' · ' + t(over ? 'limitOver' : near ? 'limitNear' : 'limitOk') : '') };
 }
 const isLimit = c => !!c && c.goalType === 'limit' && !!sanitizeGoal(c.goal);
 
-/* ---------- v7b: Serien ---------- */
+/* Serien */
 const PERIOD_START = { day: startOfDay, week: startOfWeek, month: startOfMonth };
 function nextPeriod(d, p) { const x = new Date(d); if (p === 'day') x.setDate(x.getDate() + 1); else if (p === 'week') x.setDate(x.getDate() + 7); else x.setMonth(x.getMonth() + 1, 1); return x; }
 /** Aufeinanderfolgende Zeiträume (Zeitraum des Ziels), in denen das Ziel erreicht wurde.
@@ -3543,7 +3542,7 @@ function streaks(c, list, L = ledger(list)) {
   const start = PERIOD_START[g.period], sums = new Map();
   list.forEach((e, i) => { const k = +start(new Date(e.timestamp)); sums.set(k, (sums.get(k) || 0) + L.eff[i]); });
   const cur0 = +start(new Date()), need = goalTarget(c, g); let run = 0, best = 0;
-  if (c.goalType === 'limit') { // v11: Limit – abgeschlossene Zeiträume im Limit zählen (auch ganz ohne Eintrag); der laufende zählt erst am Ende, bricht aber bei Überschreiten
+  if (c.goalType === 'limit') { // Limit – abgeschlossene Zeiträume im Limit zählen (auch ganz ohne Eintrag); der laufende zählt erst am Ende, bricht aber bei Überschreiten
     const cr = Date.parse(c.createdAt), first = list.length ? Date.parse(list[0].timestamp) : NaN, s0 = Math.min(isNaN(cr) ? Infinity : cr, isNaN(first) ? Infinity : first);
     if (isFinite(s0)) for (let d = start(new Date(s0)); +d <= cur0; d = nextPeriod(d, g.period)) {
       const v = sums.get(+d) || 0;
@@ -3559,7 +3558,7 @@ function streaks(c, list, L = ledger(list)) {
   return { cur: run, best, period: g.period };
 }
 const PKEY = { day: 'Day', week: 'Week', month: 'Month' };
-/* ---------- Version 3b: Gewohnheits-Stärke (wie Loop Habit Tracker: exponentiell gewichteter Anteil erfüllter Zeiträume) ----------
+/* ---------- Gewohnheits-Stärke (wie Loop Habit Tracker: exponentiell gewichteter Anteil erfüllter Zeiträume) ----------
    score = score · m + (erfüllt ? 1 − m : 0) je Zeitraum seit Beginn (createdAt bzw. erster Eintrag); m = 0,5^(1/Halbwertszeit).
    Halbwertszeit wie Loop (13 Tage · √Häufigkeit): Tag 13, Woche ≈ 5, Monat ≈ 2,4 Zeiträume. Der laufende Zeitraum zählt erst, wenn er
    erfüllt ist (Limit: erst, wenn es überschritten ist – dann als verfehlt). Limit: erfüllt = im Limit geblieben. */
@@ -3579,7 +3578,7 @@ function habitStrength(c, list, L = ledger(list)) {
   return { pct: Math.round(score * 100), score, periods: n, period: g.period, limit: lim };
 }
 const strLevel = p => t(p >= 80 ? 'strLvl3' : p >= 50 ? 'strLvl2' : p >= 20 ? 'strLvl1' : 'strLvl0');
-/** Version 3b: Fällig = Ziel (mehr ist besser, Tag/Woche/Monat) im laufenden Zeitraum noch nicht erreicht; Limits und Zähler ohne Ziel nie */
+/* * Fällig = Ziel (mehr ist besser, Tag/Woche/Monat) im laufenden Zeitraum noch nicht erreicht; Limits und Zähler ohne Ziel nie */
 function dueInfo(c, es = entriesOf(c.id)) {
   if (c.archived || veiled(c) || c.goalType === 'limit') return null;
   const g = sanitizeGoal(c.goal); if (!g || g.period === 'total') return null;
@@ -3590,7 +3589,7 @@ function dueInfo(c, es = entriesOf(c.id)) {
 const streakText = s => t('streakCur' + PKEY[s.period], { n: s.cur });
 const bestText = s => t('streakBest' + PKEY[s.period], { n: s.best });
 
-/* ---------- v7b: Kosten (Cent-genau, Euro) ---------- */
+/* Kosten (Cent-genau, Euro) */
 const unitPrice = (c, e) => (isPrice(e.price) ? e.price : isPrice(c.price) ? c.price : 0);
 const costsOn = (c, list) => isPrice(c.price) || list.some(e => isPrice(e.price));
 const cents = (c, e, d) => (isTime(c) ? Math.round(unitPrice(c, e) * 100 * d / 3600) : Math.round(unitPrice(c, e) * 100) * d); // Zeit: Preis pro Stunde
@@ -3612,7 +3611,7 @@ function parsePrice(str) {
 }
 const priceInput = v => (isPrice(v) ? new Intl.NumberFormat(intlLocale(), { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: false }).format(v) : '');
 
-/* ---------- v7: Erinnerungen (über die Kalender-App, .ics) ---------- */
+/* Erinnerungen (über die Kalender-App, .ics) */
 const ICS_DAYS = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU']; // ISO-Wochentag 1..7
 /** Erinnerung prüfen: { time: 'HH:MM', days: [1..7] } oder null */
 function sanitizeReminder(r) {
@@ -3674,7 +3673,7 @@ async function addToCalendar(c, rem) {
   return res;
 }
 
-/* ---------- v7: Diagramm ---------- */
+/* Diagramm */
 const CHART_KEY = 'zaehler-chart-mode';
 const CHART_WHAT_KEY = 'zaehler-chart-value';
 function chartBuckets(list, mode, vals) {
@@ -3707,7 +3706,7 @@ function renderChart(c, list) {
   b.forEach((x, i) => {
     const cx = Math.round(left + slot * i + slot / 2), h = Math.round(x.n / max * ph), cur = i === n - 1;
     const full = mode === 'day' ? fmtDate(x.s) : mode === 'week' ? `${fmtDate(x.s)} – ${fmtDate(new Date(x.e - 864e5))}` : new Intl.DateTimeFormat(loc, { month: 'long', year: 'numeric' }).format(x.s);
-    // Version 3.3: ganze Spalte antippbar (unsichtbares Rechteck über die volle Höhe) → Einträge dieses Tages / dieser Woche / dieses Monats
+    // ganze Spalte antippbar (unsichtbares Rechteck über die volle Höhe) → Einträge dieses Tages / dieser Woche / dieses Monats
     const sel = chartSel && chartSel.cid === c.id && chartSel.kind === mode && chartSel.s === +x.s;
     svg += `<g class="bar-g${sel ? ' sel' : ''}" role="button" tabindex="0" data-s="${+x.s}" data-e="${+x.e}" data-i="${i}" aria-label="${esc(t('barAria', { label: full }))}"><title>${esc(money ? t('chartBarCost', { label: full, v: fmtMoney(x.n) }) : tm ? t('chartBarCost', { label: full, v: fmtDur(x.n) }) : t('chartBar', { label: full, n: x.n }))}</title>`
       + `<rect class="bar-hit" x="${(left + slot * i).toFixed(1)}" y="0" width="${slot.toFixed(1)}" height="${H}" rx="6"/>`;
@@ -3728,7 +3727,7 @@ function renderChart(c, list) {
   $('chartRange').textContent = `${fmtDate(b[0].s)} – ${fmtDate(new Date(b[n - 1].e - 864e5))}`;
 }
 
-/* ---------- v7: Daten normalisieren (verlustfrei; alte Daten ohne goal/reminder bleiben gültig) ---------- */
+/* Daten normalisieren (verlustfrei; alte Daten ohne goal/reminder bleiben gültig) */
 function normalizeDb(s) {
   s.settings = s.settings && typeof s.settings === 'object' ? s.settings : {};
   s.counters.forEach((c, i) => {
@@ -3738,22 +3737,22 @@ function normalizeDb(s) {
     if ('step' in c && !(Number.isInteger(c.step) && c.step >= 1 && c.step <= 999)) delete c.step;
     if ('category' in c) { if (typeof c.category === 'string' && c.category.trim()) c.category = c.category.trim().slice(0, 30); else delete c.category; }
     if ('price' in c && !isPrice(c.price)) delete c.price;
-    if ('archived' in c && c.archived !== true) delete c.archived; // v7c
-    if ('reset' in c && !['day', 'week', 'month'].includes(c.reset)) delete c.reset; // Version 3b: Auto-Reset day|week|month
-    if ('locked' in c && c.locked !== true) delete c.locked; // Version 3b: gesperrt
-    if ('hidden' in c && c.hidden !== true && c.hidden !== 'blur') delete c.hidden; // Version 3.1: versteckt (true = unsichtbar, 'blur' = unscharf)
-    if ('sizes' in c && !(c.sizes = sanitizeSizes(c.sizes))) delete c.sizes; // Version 3.4
+    if ('archived' in c && c.archived !== true) delete c.archived;
+    if ('reset' in c && !['day', 'week', 'month'].includes(c.reset)) delete c.reset; // Auto-Reset day|week|month
+    if ('locked' in c && c.locked !== true) delete c.locked; // gesperrt
+    if ('hidden' in c && c.hidden !== true && c.hidden !== 'blur') delete c.hidden; // versteckt (true = unsichtbar, 'blur' = unscharf)
+    if ('sizes' in c && !(c.sizes = sanitizeSizes(c.sizes))) delete c.sizes;
     if ('runningSince' in c && !(c.type === 'time' && typeof c.runningSince === 'string' && !isNaN(new Date(c.runningSince)))) delete c.runningSince;
   });
-  for (const e of s.entries) { // v7b: Menge/Preis pro Eintrag (fehlen bei alten Daten = 1 bzw. Zählerpreis)
+  for (const e of s.entries) { // Menge/Preis pro Eintrag (fehlen bei alten Daten = 1 bzw. Zählerpreis)
     if (e && 'amount' in e && !validAmount(e.amount)) delete e.amount;
     if (e && 'price' in e && !isPrice(e.price)) delete e.price;
-    if (e && 'duration' in e && !validDuration(e.duration)) delete e.duration; // v7c
+    if (e && 'duration' in e && !validDuration(e.duration)) delete e.duration;
     if (e && 'photo' in e && !(typeof e.photo === 'string' && e.photo && e.photo.length <= 80)) delete e.photo;
-    if (e && 'size' in e && e.size !== 's' && e.size !== 'l') delete e.size; // Version 3.4
+    if (e && 'size' in e && e.size !== 's' && e.size !== 'l') delete e.size;
     if (e && 'vol' in e && !isVol(e.vol)) delete e.vol;
   }
-  // Version 3.5: einmalige Umstellung – bestehende Getränke-Zähler (Bier, Wasser, Kaffee, Wein, Saft, Cola, Tee …) bekommen Klein / Groß.
+  // einmalige Umstellung – bestehende Getränke-Zähler (Bier, Wasser, Kaffee, Wein, Saft, Cola, Tee …) bekommen Klein / Groß.
   // Merker settings.sizesAuto: danach wird nie wieder automatisch eingeschaltet (selbst ausgeschaltet bleibt aus). Alte Einträge bleiben ohne Größe.
   // Läuft nur im Speicher; dauerhaft wird es mit dem nächsten Speichern (bis dahin bei jedem Start gleich – idempotent).
   if (s.settings.sizesAuto !== true) {
@@ -3763,7 +3762,7 @@ function normalizeDb(s) {
   return s;
 }
 
-/* ---------- v7c: Fotos (IndexedDB; im localStorage steht nur die id am Eintrag) ---------- */
+/* Fotos (IndexedDB; im localStorage steht nur die id am Eintrag) */
 const PHOTO_DB = 'zaehler-fotos', PHOTO_STORE = 'photos', PHOTO_MAX = 1280, PHOTO_Q = 0.7;
 let photoDbP = null;
 function photoDb() {
@@ -3868,7 +3867,7 @@ async function applyPhoto(e, st) {
   if (old) { photoDel(old).catch(() => {}); forgetPhoto(old); }
   return true;
 }
-/* v10: Vorschaubilder statt 1280-px-Fotos in der Liste (kleiner Speicher, kein großes Dekodieren beim Scrollen),
+/* Vorschaubilder statt 1280-px-Fotos in der Liste (kleiner Speicher, kein großes Dekodieren beim Scrollen),
    erst kurz bevor sie ins Bild scrollen geladen. Die Vollansicht nutzt weiter das Originalfoto. */
 const THUMB_PX = 192, photoThumbs = new Map(), thumbOwn = new Set();
 // Verkleinern im Hintergrund-Thread (OffscreenCanvas im Worker), damit der Hauptthread beim Scrollen frei bleibt; sonst Notlösung im Hauptthread
@@ -3931,7 +3930,7 @@ function hydratePhotos(root = document) {
   next(); next(); // zwei gleichzeitig
 }
 
-/* ---------- v7c: Zeit messen (Start/Stopp; laufende Uhr = runningSince am Zähler, übersteht Neuladen) ---------- */
+/* Zeit messen (Start/Stopp; laufende Uhr = runningSince am Zähler, übersteht Neuladen) */
 function stopTimerCore(c) {
   if (!c.runningSince) return null;
   const start = new Date(c.runningSince), sec = Math.min(MAX_DUR, Math.round((Date.now() - start) / 1000));
@@ -3961,14 +3960,14 @@ function tickClocks() {
 }
 setInterval(tickClocks, 1000);
 
-/* ---------- v7c: Archiv ---------- */
+/* Archiv */
 function setArchived(id, on) {
   const c = counter(id); if (!c) return;
   if (on) { stopTimerCore(c); c.archived = true; } else delete c.archived;
   save();
 }
 
-/* ---------- v8: Wischen nach links → Aktionen (Archivieren / Löschen; im Archiv: Wiederherstellen / Löschen) ---------- */
+/* Wischen nach links → Aktionen (Archivieren / Löschen; im Archiv: Wiederherstellen / Löschen) */
 let swOpen = null; // { wrap, front, close } der aktuell offenen Zeile
 const SW_FULL = 0.55; // Anteil der Zeilenbreite, ab dem „ganz durchgewischt“ gilt
 const SW_START = 14; // px; erst ab hier und wenn waagerecht klar überwiegt (Lang-Druck bricht schon bei 12 px ab)
@@ -3978,10 +3977,10 @@ function bindSwipe(wrap, front, enabled = () => true, opts = {}) {
   const acts = wrap.querySelector('.sw-acts');
   let st = null, x = 0, suppress = false, raf = 0;
   const W = () => acts.offsetWidth || 168;
-  const prog = (v, w = W()) => { acts.style.setProperty('--p', Math.min(1, Math.max(0, -v / w)).toFixed(3)); }; // Version 3: Knöpfe wachsen/erscheinen mit
+  const prog = (v, w = W()) => { acts.style.setProperty('--p', Math.min(1, Math.max(0, -v / w)).toFixed(3)); }; // Knöpfe wachsen/erscheinen mit
   const set = (v, anim) => { if (raf) { cancelAnimationFrame(raf); raf = 0; } x = v; wrap.classList.toggle('sw-anim', !!anim); wrap.classList.toggle('sw-on', v < 0 || !!st);
     front.style.transform = v ? `translateX(${v}px)` : ''; prog(v); };
-  // v10: beim Ziehen nur einmal pro Bild verschieben (kein Layout-Lesen pro Bewegung)
+  // beim Ziehen nur einmal pro Bild verschieben (kein Layout-Lesen pro Bewegung)
   const drag = v => { x = v; if (!raf) raf = requestAnimationFrame(() => { raf = 0; front.style.transform = x ? `translateX(${x}px)` : ''; prog(x, st && st.w || W()); }); };
   const close = (anim = true) => { set(0, anim); wrap.classList.remove('sw-open'); front.removeAttribute('aria-describedby');
     setTimeout(() => { if (x === 0 && !st) wrap.classList.remove('sw-on', 'sw-anim'); }, anim ? 280 : 0); };
@@ -4005,7 +4004,7 @@ function bindSwipe(wrap, front, enabled = () => true, opts = {}) {
     e.preventDefault();
     let v = st.base + dx; const w = st.w;
     if (v > 0) v = 0;
-    if (opts.full) { // Version 3: Eintragszeilen – ganz durchwischen löscht sofort (wie iOS-Mail)
+    if (opts.full) { // Eintragszeilen – ganz durchwischen löscht sofort (wie iOS-Mail)
       v = Math.max(-st.rw, v); const f = v < -st.rw * SW_FULL;
       if (f !== !!st.full) { st.full = f; wrap.classList.toggle('sw-full', f); }
     } else if (v < -w) v = -w + (v + w) * 0.3; // Gummiband über die Knöpfe hinaus
@@ -4037,9 +4036,9 @@ document.addEventListener('pointerdown', e => {
   if (o.front.contains(e.target)) { e.stopPropagation(); const eat = ev => { ev.preventDefault(); ev.stopPropagation(); }; document.addEventListener('click', eat, { capture: true, once: true }); setTimeout(() => document.removeEventListener('click', eat, true), 600); }
 }, true);
 document.addEventListener('scroll', () => { if (swOpen) swClose(); }, { capture: true, passive: true });
-// v8: Navigationsleiste wird beim Scrollen zu Glas
+// Navigationsleiste wird beim Scrollen zu Glas
 const syncScrolled = () => document.documentElement.classList.toggle('scrolled', window.scrollY > 4);
-// v10: Scroll-Arbeit gebündelt einmal pro Bild; merkt sich die letzte Interaktion (Minuten-Aktualisierung wartet, solange gescrollt wird)
+// Scroll-Arbeit gebündelt einmal pro Bild; merkt sich die letzte Interaktion (Minuten-Aktualisierung wartet, solange gescrollt wird)
 let lastInteract = 0, wasScrolled = null, wasTop = null;
 const onAnyScroll = e => { // Scroll-Ereignisse kommen ohnehin höchstens einmal pro Bild; hier nur billige Vergleiche, Arbeit nur beim Wechsel
   lastInteract = e ? e.timeStamp : performance.now();
@@ -4051,7 +4050,7 @@ const onAnyScroll = e => { // Scroll-Ereignisse kommen ohnehin höchstens einmal
 window.addEventListener('scroll', onAnyScroll, { passive: true }); syncScrolled();
 $('sheetBox').addEventListener('scroll', onAnyScroll, { passive: true });
 document.addEventListener('touchstart', () => { lastInteract = performance.now(); }, { passive: true, capture: true });
-// Version 3: SF-Symbol-ähnliche Strich-Icons (weiß, currentColor) statt Emoji
+// SF-Symbol-ähnliche Strich-Icons (weiß, currentColor) statt Emoji
 const SW_IC = {
   trash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15"/><path d="M9.3 6.5V4.9c0-.8.6-1.4 1.4-1.4h2.6c.8 0 1.4.6 1.4 1.4v1.6"/><path d="M6.4 6.5l.85 12.1c.08 1.1.98 1.9 2.07 1.9h5.36c1.09 0 1.99-.8 2.07-1.9l.85-12.1"/><path d="M10.2 10.6v6M13.8 10.6v6"/></svg>',
   archive: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="4" width="17.6" height="4.6" rx="1.3"/><path d="M4.9 8.6v9.5c0 1.3 1 2.3 2.3 2.3h9.6c1.3 0 2.3-1 2.3-2.3V8.6"/><path d="M9.8 12.4h4.4"/></svg>',
@@ -4066,8 +4065,8 @@ function archiveWithUndo(cid) {
   toast(t('toastArchived', { name: c.name }), [[t('undo'), () => { setArchived(cid, false); render(); }]], 5000);
 }
 /** Löschen mit Rückfrage („Stattdessen archivieren“) und Rückgängig (inkl. Fotos aus IndexedDB). Ergebnis: 'del' | 'arch' | null */
-/** v9: Löschen ohne Rückfrage – sofort weg, „Rückgängig“ (~6 s) stellt Zähler, Einträge und Fotos wieder her. */
-/* ---------- Version 3b: Sperren (keine Änderungen bis zum Entsperren) und Ausblenden ---------- */
+/* Löschen ohne Rückfrage – sofort weg, „Rückgängig“ (~6 s) stellt Zähler, Einträge und Fotos wieder her. */
+/* ---------- Sperren (keine Änderungen bis zum Entsperren) und Ausblenden */
 const LOCK_SVG = '<svg class="lk" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3" y="7" width="10" height="7.6" rx="2.2" fill="currentColor"/><path d="M5.3 7.2V5.3a2.7 2.7 0 0 1 5.4 0v1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
 /** true = gesperrt: kurze Meldung mit „Entsperren“ (fragt nach) und nichts tun */
 function lockBlock(c) {
@@ -4077,7 +4076,7 @@ function lockBlock(c) {
 async function askUnlock(cid) {
   const c0 = counter(cid); if (!c0 || !isLocked(c0)) return false;
   if (!(await confirmBox(t('unlockQ', { name: c0.name }), t('unlock')))) return false;
-  const c = changeCounter(cid, x => { delete x.locked; }); if (!c) return false; // Version 3.2: frisch per id, nicht c0
+  const c = changeCounter(cid, x => { delete x.locked; }); if (!c) return false; // frisch per id, nicht c0
   toast(t('unlockedToast', { name: c.name })); return true;
 }
 function setLocked(cid, on) {
@@ -4086,14 +4085,14 @@ function setLocked(cid, on) {
   const c = changeCounter(cid, x => { x.locked = true; });
   toast(t('lockedOn', { name: c.name }), [[t('undo'), () => changeCounter(cid, x => { delete x.locked; })]], 5000);
 }
-/* ---------- Version 3.1: Versteck-Modus (Code) – Version 3.8: Face ID / Passkeys entfernt, nur noch ein 4-stelliger Code ----------
+/* ---------- Versteck-Modus (Code) – Face ID / Passkeys entfernt, nur noch ein 4-stelliger Code ----------
    Code: nur als PBKDF2-Hash (SHA-256, zufälliges Salz) in localStorage „zaehler-privacy“ – Geräte-Einstellung, nicht im Backup.
    Entsperrt gilt nur im Speicher (privOpen) – weg bei Hintergrund, nach 5 Min. ohne Tippen oder mit „Wieder verstecken“. */
 const PRIV_KEY = 'zaehler-privacy', PIN_ITER = 210000, PRIV_IDLE = 5 * 60 * 1000;
 const EYE_OFF = '<svg class="eo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1.8 8s2.3-4.6 6.2-4.6S14.2 8 14.2 8s-2.3 4.6-6.2 4.6S1.8 8 1.8 8z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="1.9" fill="currentColor"/><path d="M2.6 13.4 13.4 2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
 function privGet() { try { const o = JSON.parse(lsGet(PRIV_KEY) || 'null'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
 const privSet = o => lsSet(PRIV_KEY, JSON.stringify(o));
-// Version 3.8: Face ID entfernt – gespeicherte Passkey-Verweise löschen (Code-Hash und versteckte Zähler bleiben unangetastet)
+// Face ID entfernt – gespeicherte Passkey-Verweise löschen (Code-Hash und versteckte Zähler bleiben unangetastet)
 try { const p = JSON.parse(localStorage.getItem(PRIV_KEY) || 'null'), old = p && typeof p === 'object' ? ['cred', 'credRp', 'credTr', 'faceBad', 'face'].filter(k => k in p) : []; // direkt, lsGet/lsSet kommen erst weiter unten
   if (old.length) { old.forEach(k => delete p[k]); localStorage.setItem(PRIV_KEY, JSON.stringify(p)); } } catch (e) {}
 const hasPin = () => { const p = privGet(); return typeof p.hash === 'string' && typeof p.salt === 'string'; };
@@ -4157,7 +4156,7 @@ function codePad(o) {
 /** Neuen Code festlegen (zweimal eingeben). true = gespeichert */
 async function pinCreate() {
   if (!(window.crypto && crypto.subtle)) { toast(t('pinNoCrypto')); return false; }
-  const a = await codePad({ title: t('pinNewTitle'), sub: t('pinNewSub'), len: 4 }); // Version 3.8: genau 4 Ziffern, prüft automatisch
+  const a = await codePad({ title: t('pinNewTitle'), sub: t('pinNewSub'), len: 4 }); // genau 4 Ziffern, prüft automatisch
   if (!a || !a.pin) return false;
   const b = await codePad({ title: t('pinConfirmTitle'), sub: t('pinConfirmSub'), len: a.pin.length, check: async x => x === a.pin || t('pinMismatch') });
   if (!b || !b.pin) return false;
@@ -4183,7 +4182,7 @@ async function privUnlock(sub = null, open = true) {
   }
   return false;
 }
-/** Version 3.8: alter Code mit 5–6 Ziffern (oder unbekannter Länge) → einmal „Bitte wähle einen neuen 4-stelligen Code“ (wegtippbar; „Code ändern“ bleibt in den Einstellungen) */
+/* * alter Code mit 5–6 Ziffern (oder unbekannter Länge) → einmal „Bitte wähle einen neuen 4-stelligen Code“ (wegtippbar; „Code ändern“ bleibt in den Einstellungen) */
 const pinLong = (p = privGet()) => typeof p.hash === 'string' && p.len !== 4;
 function pin4Ask(pin) {
   const p = privGet(); if (!pinLong(p) || p.ask4) return; p.ask4 = true; privSet(p);
@@ -4227,14 +4226,14 @@ async function setHide(cid, style) {
   const c0 = counter(cid); if (!c0) return;
   if (hideOf(c0) && hasPin() && !privOpen && !(await privUnlock())) return;
   if (style && !hasPin() && !(await pinIntro())) { toast(t('veilNoPin')); return; }
-  // Version 3.2: nach Code-Abfrage/Code-Festlegen den Zähler frisch per id holen und über changeCounter ändern
+  // nach Code-Abfrage/Code-Festlegen den Zähler frisch per id holen und über changeCounter ändern
   const cur = counter(cid); if (!cur) return; const prev = cur.hidden;
   const c = changeCounter(cid, x => { if (style) x.hidden = style === 'blur' ? 'blur' : true; else delete x.hidden; });
   if (style) veilNow();
   const back = () => changeCounter(cid, x => { if (prev === undefined) delete x.hidden; else x.hidden = prev; });
   toast(style ? t('veilOn') : t('veilOff', { name: c.name }), style && !prev ? [[t('undo'), back]] : [], 5000);
 }
-/** Version 3.2: Verstecken wirkt sofort – war der Versteck-Modus gerade entsperrt, wird er wieder verborgen (sonst bliebe der Zähler bis zum Neustart sichtbar) */
+/* * Verstecken wirkt sofort – war der Versteck-Modus gerade entsperrt, wird er wieder verborgen (sonst bliebe der Zähler bis zum Neustart sichtbar) */
 function veilNow() {
   if (privOpen) { privLock(true); return; }
   const id = currentId(), c = id && counter(id);
@@ -4269,7 +4268,7 @@ async function tileMenu(cid) {
     ${hs ? `<button class="btn" type="button" data-v="unhide" id="tmUnhide">${EYE_OFF} ${esc(t('tmUnhide'))}</button><button class="btn" type="button" data-v="${hs === 'blur' ? 'hide' : 'blur'}" id="tmStyle">${esc(t(hs === 'blur' ? 'tmToInv' : 'tmToBlur'))}</button>`
       : `<button class="btn" type="button" data-v="hide" id="tmHide">${EYE_OFF} ${esc(t('tmHideInv'))}</button><button class="btn" type="button" data-v="blur" id="tmBlur">${esc(t('tmHideBlur'))}</button>`}
     <button class="btn" type="button" data-v="no">${esc(t('cancel'))}</button></div>`);
-  const now = counter(cid); if (!now) return; // Version 3.2: Zustand bei der Auswahl, nicht beim Öffnen
+  const now = counter(cid); if (!now) return; // Zustand bei der Auswahl, nicht beim Öffnen
   if (v === 'lock') setLocked(cid, !isLocked(now));
   else if (v === 'hide') setHide(cid, 'invisible'); else if (v === 'blur') setHide(cid, 'blur'); else if (v === 'unhide') setHide(cid, null);
 }
@@ -4297,7 +4296,7 @@ function deleteCounterNow(cid) {
   return true;
 }
 
-/* ---------- Version 3: Eintrag per Wischen löschen – sofort, 6 s „Rückgängig“ (stellt auch das Foto wieder her) ---------- */
+/* ---------- Eintrag per Wischen löschen – sofort, 6 s „Rückgängig“ (stellt auch das Foto wieder her) */
 function deleteEntryNow(eid) {
   const i = db.entries.findIndex(x => x.id === eid); if (i < 0) return false;
   if (lockBlock(counter(db.entries[i].counterId))) { swClose(); return false; }
@@ -4327,7 +4326,7 @@ document.addEventListener('pointerdown', e => {
   li.querySelector('.sw-acts [data-sw=del]').onclick = () => deleteEntryNow(li.dataset.eid);
 }, { capture: true, passive: true });
 
-/* ---------- v8: Runterwischen schließt Seite (Detail, Rückblick) bzw. Blatt (Dialog, Menü, Archiv) – wie iOS-Sheets ---------- */
+/* Runterwischen schließt Seite (Detail, Rückblick) bzw. Blatt (Dialog, Menü, Archiv) – wie iOS-Sheets */
 // Verlauf: Seiten, die von der Startseite aus geöffnet wurden, merken sich das im history.state; „Zurück“ geht dann per history.back()
 // (kein neuer Verlaufseintrag, Browser-Zurück/Vor bleiben stimmig).
 function navTo(hash) {
@@ -4371,7 +4370,7 @@ function pullApply(d, p = pull) {
   p.d = d;
   if (p.kind === 'sheet') {
     $('sheetCard').style.transform = `translateY(${d}px)`;
-    $('sheetDim').style.opacity = String(Math.max(0, 1 - f * 1.4)); // v10: Abdunklung als eigene Ebene per opacity (kein Neuzeichnen, keine Stil-Neuberechnung des Blatts)
+    $('sheetDim').style.opacity = String(Math.max(0, 1 - f * 1.4)); // Abdunklung als eigene Ebene per opacity (kein Neuzeichnen, keine Stil-Neuberechnung des Blatts)
   } else {
     p.el.style.transform = `translateY(${d}px) scale(${1 - f * 0.06})`;
     $('home').style.transform = `scale(${0.94 + f * 0.06})`;
@@ -4391,12 +4390,12 @@ function pullMove(x, y, ts) {
   if (!p.active) {
     if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { p.dead = true; return false; } // waagerecht: z. B. Kachel-/Zeilenwischen
     if (dy < -6) { p.dead = true; return false; } // nach oben: normales Scrollen
-    if (dy < PULL_START || dy < Math.abs(dx) * 1.5) return dy > 4; // noch unentschieden; Scrollen nach unten verhindern (Version 3: erst ab 4 px – ein Tipp mit Zittern bleibt ein Tipp)
+    if (dy < PULL_START || dy < Math.abs(dx) * 1.5) return dy > 4; // noch unentschieden; Scrollen nach unten verhindern (erst ab 4 px – ein Tipp mit Zittern bleibt ein Tipp)
     pullActivate();
   }
   const raw = dy - PULL_START, d = raw >= 0 ? raw : -Math.min(24, Math.sqrt(-raw) * 3); // Gummiband nach oben
   const dt = Math.max(1, ts - p.lt); p.v = 0.7 * ((y - p.ly) / dt) + 0.3 * p.v; p.lt = ts; p.ly = y;
-  p.d = d; // v10: höchstens einmal pro Bild zeichnen
+  p.d = d; // höchstens einmal pro Bild zeichnen
   if (!pullRaf) pullRaf = requestAnimationFrame(() => { pullRaf = 0; if (pull === p && p.active) pullApply(p.d, p); });
   return true;
 }
@@ -4436,7 +4435,7 @@ function askDiscard() {
 // Touch: touchmove nicht passiv, damit iOS/Chrome beim Runterziehen oben nicht selbst „gummibandeln“
 let eatClick = false;
 document.addEventListener('touchstart', e => { if (e.touches.length !== 1) { pull = null; return; } const tt = e.touches[0]; pullBegin(tt.clientX, tt.clientY, e.target, e.timeStamp); }, { passive: true });
-// v10: Der blockierende touchmove-Listener hängt nur dann am Dokument, wenn ein Runterwischen überhaupt starten kann
+// Der blockierende touchmove-Listener hängt nur dann am Dokument, wenn ein Runterwischen überhaupt starten kann
 // (Detailseite/Rückblick ganz oben oder Blatt ganz oben). Sonst scrollt der Browser ohne auf JavaScript zu warten (Startseite immer).
 const onPullTouchMove = e => {
   if (!pull) return; const tt = e.touches[0];
@@ -4463,12 +4462,12 @@ document.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') ret
 document.addEventListener('click', e => { if (eatClick) { eatClick = false; e.preventDefault(); e.stopPropagation(); } }, true);
 document.addEventListener('contextmenu', e => { if (pull && pull.active) e.preventDefault(); }, true);
 
-/* ---------- v7c: Suche (ohne Groß-/Kleinschreibung und Akzente) ---------- */
+/* Suche (ohne Groß-/Kleinschreibung und Akzente) */
 const norm = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss').toLowerCase();
 const matchAll = (hay, toks) => { const h = norm(hay); return toks.every(k => h.includes(k)); };
 let searchQ = '', searchOpen = false, focusEntryId = null;
 
-/* ---------- v7c: Jahresrückblick ---------- */
+/* Jahresrückblick */
 const yearsWithData = () => [...new Set(db.entries.filter(e => { const c = counter(e.counterId); return c && !veiled(c); }).map(e => new Date(e.timestamp).getFullYear()))].filter(Number.isFinite).sort((a, b) => b - a);
 function yearStreak(c, list, L, y) {
   const g = sanitizeGoal(c.goal), goal = !!g && g.period !== 'total', period = goal ? g.period : 'day', start = PERIOD_START[period], need = goal ? goalTarget(c, g) : 1;
@@ -4554,7 +4553,7 @@ function openSheet(html, onMount) {
     sheetResolve = res; hideToast(); $('sheetBox').innerHTML = html; $('sheet').classList.add('show'); document.documentElement.classList.add('sheet-open'); $('sheetBox').scrollTop = 0; // neues Blatt beginnt oben
     $('sheetBox').querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => closeSheet(b.dataset.v)));
     if (onMount) onMount($('sheetBox'));
-    sheetSnap = formState($('sheetBox')); // v8: für „Änderungen verwerfen?“ beim Runterwischen
+    sheetSnap = formState($('sheetBox')); // für „Änderungen verwerfen?“ beim Runterwischen
   });
 }
 function closeSheet(v = null) {
@@ -4565,7 +4564,7 @@ $('sheet').addEventListener('click', e => { if (e.target.id === 'sheet' && !igno
 const confirmBox = (text, yes = t('ok'), danger = false, no = t('cancel')) =>
   openSheet(`<p>${esc(text)}</p><div class="row"><button class="btn" data-v="no" type="button">${esc(no)}</button>
     <button class="btn ${danger ? 'danger' : 'primary'}" data-v="yes" id="sheetYes" type="button">${esc(yes)}</button></div>`).then(v => v === 'yes');
-/* v11: Rückmeldung beim Zählen. iOS Safari kennt navigator.vibrate nicht; dort tippt der Finger auf einen unsichtbaren
+/* Rückmeldung beim Zählen. iOS Safari kennt navigator.vibrate nicht; dort tippt der Finger auf einen unsichtbaren
    <input type=checkbox switch> über der großen Taste (iOS 17.4+ gibt beim Umschalten eines Switches einen Haptik-Tick, seit iOS 26.5 nur bei echtem Tippen).
    Android/andere: navigator.vibrate. Ton: kurzer, leiser Klick per WebAudio (synthetisch, keine Datei). Einstellungen nur auf diesem Gerät. */
 const HAPTIC_KEY = 'zaehler-haptic', SOUND_KEY = 'zaehler-sound';
@@ -4602,22 +4601,22 @@ window.addEventListener('hashchange', () => { arranging = false; recentOpen = nu
 function render() {
   updateBanner();
   const id = currentId(); let c = id && counter(id);
-  if (c && veiled(c)) { history.replaceState(null, '', location.pathname + location.search); c = null; } // Version 3.1: verborgene Zähler nie öffnen
+  if (c && veiled(c)) { history.replaceState(null, '', location.pathname + location.search); c = null; } // verborgene Zähler nie öffnen
   const rv = location.hash.match(/^#y=(\d{4})$/);
   $('review').hidden = !rv || !!c;
   $('home').hidden = !!c || !!rv; $('detail').hidden = !c;
   if (c) renderDetail(c); else if (rv) renderReview(+rv[1]); else renderHome();
   tickClocks();
-  if (dayView) dayView.refresh(); // Version 3.3: offenes Tagesblatt sofort mitaktualisieren (Löschen, Rückgängig, Bearbeiten)
+  if (dayView) dayView.refresh(); // offenes Tagesblatt sofort mitaktualisieren (Löschen, Rückgängig, Bearbeiten)
 }
 const FILTER_KEY = 'zaehler-filter';
 function renderHome() {
   swOpen = null;
   const list = $('list'); list.innerHTML = '';
-  // Version 3.1: unsichtbare Zähler fehlen ganz; unscharfe bleiben als Kachel (ohne Inhalt), aber nicht in Fällig/Suche/Kategorien
+  // unsichtbare Zähler fehlen ganz; unscharfe bleiben als Kachel (ohne Inhalt), aber nicht in Fällig/Suche/Kategorien
   const all = sortedCounters().filter(c => !gone(c)), cs = all.filter(c => !c.archived), arch = all.filter(c => c.archived && !veiled(c)), cats = categories();
   const vis = cs.filter(c => !veiled(c)), catV = c => (veiled(c) ? '' : catOf(c));
-  // v7c: Suche – Feld ab 4 Zählern, sonst hinter 🔍
+  // Suche – Feld ab 4 Zählern, sonst hinter 🔍
   const q = searchQ.trim(), searching = !!q, showSearch = all.length >= 4 || searchOpen || searching;
   $('searchWrap').hidden = !showSearch; $('searchBtn').hidden = showSearch || !all.length; $('searchX').hidden = !searchQ && !searchOpen;
   if (searching) arranging = false;
@@ -4634,7 +4633,7 @@ function renderHome() {
   list.hidden = searching; $('searchRes').hidden = !searching;
   if (searching) { $('chips').hidden = true; renderSearch(q, vis, arch); return; }
   $('searchRes').innerHTML = '';
-  // v7b: Kategorien – Filter-Chips „Alle / …“ und Gruppen (ohne Kategorie zuletzt)
+  // Kategorien – Filter-Chips „Alle / …“ und Gruppen (ohne Kategorie zuletzt)
   let filter = lsGet(FILTER_KEY) || '';
   if (!cats.includes(filter)) filter = '';
   const chips = $('chips'); chips.hidden = !cats.length; chips.setAttribute('aria-label', t('filterAria'));
@@ -4651,7 +4650,7 @@ function renderHome() {
     list.appendChild(sec);
   }
 }
-/** Version 3b: „Fällig“ oben auf der Startseite – Ziele (mehr ist besser), die im laufenden Tag/Woche/Monat noch offen sind */
+/* * „Fällig“ oben auf der Startseite – Ziele (mehr ist besser), die im laufenden Tag/Woche/Monat noch offen sind */
 const DUE_ORDER = { day: 0, week: 1, month: 2 };
 function renderDue(cs, off) {
   const box = $('dueBox'), infos = off ? [] : cs.map(c => dueInfo(c)).filter(Boolean);
@@ -4690,20 +4689,20 @@ function renderSearch(q, cs, arch) {
   if (!mc.length && !ma.length && !notes.length) box.innerHTML = `<p class="search-empty">${esc(t('searchNone', { q }))}</p>`;
   box.querySelectorAll('[data-open-c]').forEach(b => b.onclick = () => { focusEntryId = b.dataset.entry || null; go(b.dataset.openC); });
 }
-// Version 3.1: Der Klick beim Loslassen nach dem Gedrückthalten landet sonst auf einem Knopf des gerade geöffneten Menüs
+// Der Klick beim Loslassen nach dem Gedrückthalten landet sonst auf einem Knopf des gerade geöffneten Menüs
 let lpSwallowUntil = 0;
-// Version 3.2: nur der Klick DIESES Loslassens – jede neue Berührung hebt das Schlucken auf (iOS schickt nach langem Drücken oft keinen Klick)
+// nur der Klick DIESES Loslassens – jede neue Berührung hebt das Schlucken auf (iOS schickt nach langem Drücken oft keinen Klick)
 document.addEventListener('pointerdown', () => { lpSwallowUntil = 0; }, true);
 document.addEventListener('click', e => { if (performance.now() < lpSwallowUntil && e.target.closest && e.target.closest('#sheet')) { lpSwallowUntil = 0; e.stopPropagation(); e.preventDefault(); } }, true);
 const arrHtml = (idx, count) => `<span class="arr"><button type="button" data-up aria-label="${esc(t('moveUp'))}" ${idx === 0 ? 'disabled' : ''}>▲</button><button type="button" data-down aria-label="${esc(t('moveDown'))}" ${idx === count - 1 ? 'disabled' : ''}>▼</button><button type="button" class="handle" data-handle aria-label="${esc(t('dragHandle'))}">☰</button></span>`;
-/** Version 3.1: unscharfe Kachel – kein Name, kein Emoji, keine Zahlen im DOM; Tippen fragt nach dem Code */
+/* * unscharfe Kachel – kein Name, kein Emoji, keine Zahlen im DOM; Tippen fragt nach dem Code */
 function veilTile(c, idx, count) {
   const w = document.createElement('div'); w.className = 'swipe'; w.dataset.id = c.id;
   const el = document.createElement('div'); el.className = 'tile veil'; el.dataset.id = c.id; el.style.setProperty('--c', c.color);
   el.innerHTML = `<button class="tile-main" type="button" data-open data-veil aria-label="${esc(t('veilAria'))}"><span class="emoji veil-e" aria-hidden="true"></span>
       <span class="tile-text veil-t" aria-hidden="true"><span class="vb" style="width:54%"></span><span class="vb big" style="width:26%"></span><span class="vb" style="width:80%"></span><span class="vb" style="width:44%"></span></span></button>
     <button class="plus veil-plus" type="button" data-veil tabindex="-1" aria-hidden="true">${LOCK_SVG}</button>${arrHtml(idx, count)}`;
-  // Version 3.6: nur ein echter Tipp auf diese Kachel fragt nach dem Code – kein „Geister-Klick“ vom Menü, das gerade unscharf gemacht hat
+  // nur ein echter Tipp auf diese Kachel fragt nach dem Code – kein „Geister-Klick“ vom Menü, das gerade unscharf gemacht hat
   el.querySelectorAll('[data-veil]').forEach(b => { let pd = 0; b.addEventListener('pointerdown', () => { pd = performance.now(); });
     b.onclick = e => { if (arranging || (e.detail !== 0 && (!pd || performance.now() - pd > 1500))) return; /* Berührung muss auf dieser Kachel begonnen haben; detail 0 = Tastatur */ privUnlock().then(ok => { if (ok && counter(c.id)) go(c.id); }); }; });
   el.querySelector('[data-up]').onclick = () => moveCounter(c.id, -1);
@@ -4716,7 +4715,7 @@ function tileEl(c, idx, count, swipe = false) {
   const gp = goalProgress(c, es, st), due = reminderDue(c, es), sk = streaks(c, es, L), step = stepOf(c), tm = isTime(c), run = tm && c.runningSince;
   const lk = isLocked(c), hs = gp ? habitStrength(c, es, L) : null, sz = sizesOf(c), litT = sz || hasVols(es) ? litersIn(es, startOfDay(new Date())) : 0;
   const el = document.createElement('div');
-  el.className = 'tile' + (gp && gp.done ? ' goal-done' : '') + (lk ? ' locked' : '') + (isHidden(c) ? ' is-hid' : '') + (sz && !lk && !tm ? ' has-sz' : ''); /* 3.10: Klein/Groß nebeneinander unter dem Namen */ /* 3.2: versteckt (entsperrt) deutlich markiert */ el.style.setProperty('--c', c.color); el.dataset.id = c.id;
+  el.className = 'tile' + (gp && gp.done ? ' goal-done' : '') + (lk ? ' locked' : '') + (isHidden(c) ? ' is-hid' : '') + (sz && !lk && !tm ? ' has-sz' : ''); /* Klein/Groß nebeneinander unter dem Namen */ /* versteckt (entsperrt) deutlich markiert */ el.style.setProperty('--c', c.color); el.dataset.id = c.id;
   el.innerHTML = `<button class="tile-main" type="button" data-open>
       <span class="emoji">${esc(c.emoji || '🔢')}</span>
       <span class="tile-text"><div class="tile-name">${isHidden(c) ? `<span class="tile-hid" title="${esc(t('veilBadge'))}">${EYE_OFF}<small>${esc(t('veilBadge'))}</small></span>` : ''}${lk ? `<span class="tile-lock" title="${esc(t('lockedPlus'))}">${LOCK_SVG}</span>` : ''}${esc(c.name)}</div>
@@ -4732,10 +4731,10 @@ function tileEl(c, idx, count, swipe = false) {
     ${lk ? `<button class="plus locked" type="button" data-plus aria-label="${esc(t('dueLockedAria', { name: c.name }))}">${LOCK_SVG}${HAP}</button>`
       : tm ? `<button class="plus timer${run ? ' running' : ''}" type="button" data-plus aria-label="${esc(t('timerAria', { name: c.name }))}">${run
         ? `<span class="ic">■</span><span class="clock" data-clock="${esc(c.runningSince)}">0:00</span>` : `<span class="ic">▶</span><span>${esc(t('timerStart'))}</span>`}${HAP}</button>`
-      : sz ? `<div class="plus-pair">${['l', 's'].map(k => `<button class="plus sz sz-${k}" type="button" data-plus data-size="${k}" aria-label="${esc(t('sizeAria', { name: c.name, s: sizeName(k), v: fmtL(sz[k]) }))}"><span class="szl">${glassSvg(k)}<b>${esc(t(k === 'l' ? 'sizeBtnL' : 'sizeBtnS'))}</b></span><small>${esc(fmtL(sz[k]))}</small>${HAP}</button>`).join('')}</div>` // Version 3.4
+      : sz ? `<div class="plus-pair">${['l', 's'].map(k => `<button class="plus sz sz-${k}" type="button" data-plus data-size="${k}" aria-label="${esc(t('sizeAria', { name: c.name, s: sizeName(k), v: fmtL(sz[k]) }))}"><span class="szl">${glassSvg(k)}<b>${esc(t(k === 'l' ? 'sizeBtnL' : 'sizeBtnS'))}</b></span><small>${esc(fmtL(sz[k]))}</small>${HAP}</button>`).join('')}</div>`
       : `<button class="plus" type="button" data-plus aria-label="${esc(c.name)} +${step}">+${step}${HAP}</button>`}
     ${arrHtml(idx, count)}`;
-  // Version 3b: gedrückt halten (0,6 s, ohne Bewegung) → Menü Sperren/Ausblenden; der Klick danach öffnet nicht die Detailseite
+  // gedrückt halten (0,6 s, ohne Bewegung) → Menü Sperren/Ausblenden; der Klick danach öffnet nicht die Detailseite
   const main = el.querySelector('[data-open]'); let lpT = null, lpFired = false, lx = 0, ly = 0;
   const lpCancel = () => { clearTimeout(lpT); lpT = null; };
   main.addEventListener('pointerdown', e => { if (e.button > 0 || arranging) return; lpFired = false; lx = e.clientX; ly = e.clientY; lpCancel();
@@ -4748,10 +4747,10 @@ function tileEl(c, idx, count, swipe = false) {
   el.querySelectorAll('[data-plus]').forEach(b => bindPlus(b, c.id, b, b.dataset.size || null));
   el.querySelector('[data-up]').onclick = () => moveCounter(c.id, -1);
   el.querySelector('[data-down]').onclick = () => moveCounter(c.id, 1);
-  // v8: Hülle mit Wisch-Aktionen (nur Startseite; nicht in Suche/Anordnen)
+  // Hülle mit Wisch-Aktionen (nur Startseite; nicht in Suche/Anordnen)
   const w = document.createElement('div'); w.className = 'swipe'; w.dataset.id = c.id;
   if (swipe) {
-    if (lk) { // Version 3b: gesperrt – nur „Entsperren“ (fragt nach)
+    if (lk) { // gesperrt – nur „Entsperren“ (fragt nach)
       w.innerHTML = swActs([['sw-rest sw-unlock', 'unlock', t('unlock'), 'unlock']], c.name);
       w.querySelector('[data-sw=unlock]').onclick = () => { swClose(false); askUnlock(c.id); };
     } else {
@@ -4771,7 +4770,7 @@ function renderDetail(c) {
   $('dEmoji').textContent = c.emoji || '🔢'; $('dName').textContent = c.name;
   $('dSub').textContent = r.round ? t('detailRound', { i: r.inRound, n: r.n, r: r.round, next: r.next }) + (r.full ? t('detailNewRound') : '')
     : r.reset ? `${t('detailReset' + PKEY[r.reset], { n: fmtVal(c, r.cur) })} · ${t('entriesCount', { n: es.length })}` : t('entriesCount', { n: es.length });
-  // Version 3b: gesperrt / ausgeblendet
+  // gesperrt / ausgeblendet
   { const lk = isLocked(c), hs = hideOf(c), hd = !!hs, sc = $('stateCard');
     sc.hidden = !lk && !hd;
     sc.innerHTML = (lk ? `<div class="st-row"><span>${LOCK_SVG} ${esc(t('lockedNote'))}</span><button class="btn" type="button" id="stUnlock">${esc(t('unlock'))}</button></div>` : '')
@@ -4786,13 +4785,13 @@ function renderDetail(c) {
   else { $('dPlusT').textContent = step > 1 ? '+' + step : r.round ? t('plusNr', { n: r.next }) : '+1'; $('dPlus').removeAttribute('aria-label'); }
   if (isLocked(c)) { $('dPlusT').innerHTML = `${LOCK_SVG} ${esc(t('lockedPlus'))}`; $('dPlus').setAttribute('aria-label', t('dueLockedAria', { name: c.name })); }
   $('dPlus').classList.toggle('running', !!(tm && c.runningSince));
-  { const cb = document.querySelector('#chartWhat [data-what=count], [data-what=count]'); if (cb) cb.textContent = t(tm ? 'fieldDuration' : 'chartCount'); } // v7c: Zeit-Zähler zeigen „Dauer“
-  // v7c: archiviert = nur ansehen/bearbeiten; Zeit-Zähler ohne −/+n
+  { const cb = document.querySelector('#chartWhat [data-what=count], [data-what=count]'); if (cb) cb.textContent = t(tm ? 'fieldDuration' : 'chartCount'); } // Zeit-Zähler zeigen „Dauer“
+  // archiviert = nur ansehen/bearbeiten; Zeit-Zähler ohne −/+n
   $('archCard').hidden = !arch; $('dPlus').hidden = arch; $('timerHint').hidden = arch || !tm;
-  { const sz = sizesOf(c), on = !!sz && !arch && !isLocked(c); $('dSizes').hidden = !on; if (on) $('dPlus').hidden = true; // Version 3.4: Klein / Groß statt +1
+  { const sz = sizesOf(c), on = !!sz && !arch && !isLocked(c); $('dSizes').hidden = !on; if (on) $('dPlus').hidden = true; // Klein / Groß statt +1
     if (on) for (const k of ['s', 'l']) { const K = k.toUpperCase(); $('dGlass' + K).innerHTML = glassSvg(k) + `<b id="dPlus${K}T">${esc(t(k === 'l' ? 'sizeBtnL' : 'sizeBtnS'))}</b>`; $('dPlus' + K + 'V').textContent = fmtL(sz[k]);
       $('dPlus' + K).setAttribute('aria-label', t('sizeAria', { name: c.name, s: sizeName(k), v: fmtL(sz[k]) })); }
-    const now = new Date(); // Version 3.5: Liter nur, wenn im Zeitraum Einträge mit Größe sind (alte ohne Größe zählen 0 l)
+    const now = new Date(); // Liter nur, wenn im Zeitraum Einträge mit Größe sind (alte ohne Größe zählen 0 l)
     [['Today', startOfDay(now)], ['Week', startOfWeek(now)], ['Month', startOfMonth(now)], ['Total', null]].forEach(([k, from]) => { const el = $('l' + k), v = litersIn(es, from), on = es.some(e => isVol(e.vol) && (!from || new Date(e.timestamp) >= from)); el.hidden = !on; el.textContent = on ? fmtL(v) : ''; }); }
   const fv = v => fmtVal(c, v);
   $('statsBox').classList.toggle('dur', tm);
@@ -4833,7 +4832,7 @@ function renderDetail(c) {
     $('goalCard').querySelector('h2').textContent = t(gp.limit ? 'limitLabel' : 'goalLabel');
     const gb = $('goalFill').parentElement; gb.classList.toggle('limit', gp.limit); gb.classList.toggle('near', !!gp.near); gb.classList.toggle('over', !!gp.over); }
   renderOverview(c, es, st, L, gp); renderRecent(c, es);
-  { const hs = gp ? habitStrength(c, es, L) : null; $('strBox').hidden = !hs; // Version 3b: Gewohnheits-Stärke
+  { const hs = gp ? habitStrength(c, es, L) : null; $('strBox').hidden = !hs; // Gewohnheits-Stärke
     if (hs) { $('strRing').style.setProperty('--p', hs.pct); $('strRing').setAttribute('aria-label', t('strAria', { p: hs.pct })); $('strPct').textContent = hs.pct + ' %';
       $('strLvl').textContent = strLevel(hs.pct); $('strHelp').textContent = t(hs.limit ? 'strHelpLimit' : 'strHelp', { p: t('strP' + PKEY[hs.period]) }); } }
   const sk = streaks(c, es, L);
@@ -4881,10 +4880,10 @@ async function viewPhoto(eid) {
 }
 
 /* ---------- Aktionen ---------- */
-/* ---------- v7: +1 mit Lang-Druck (Notiz) ---------- */
+/* +1 mit Lang-Druck (Notiz) */
 let ignoreBackdrop = false;
 /** Normaler Tipp = +1 wie bisher; gedrückt halten (0,55 s) = +1 und sofort Notiz-Dialog. */
-function bindPlus(btn, cid, hit = btn, size = null) { // Version 3.4: size = 's' | 'l' bei Getränken
+function bindPlus(btn, cid, hit = btn, size = null) { // size = 's' | 'l' bei Getränken
   const id = () => cid || currentId();
   let timer = null, longFired = false, sx = 0, sy = 0;
   const cancel = () => { clearTimeout(timer); timer = null; };
@@ -4900,11 +4899,11 @@ function bindPlus(btn, cid, hit = btn, size = null) { // Version 3.4: size = 's'
   hit.addEventListener('pointermove', e => { if (timer && (Math.abs(e.clientX - sx) > 12 || Math.abs(e.clientY - sy) > 12)) cancel(); });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => hit.addEventListener(ev, cancel));
   hit.addEventListener('contextmenu', e => e.preventDefault());
-  // Version 3: gezählt wird immer über den Klick der Taste (der Label-Klick blubbert genau einmal hoch). Kein preventDefault beim normalen Tipp.
+  // gezählt wird immer über den Klick der Taste (der Label-Klick blubbert genau einmal hoch). Kein preventDefault beim normalen Tipp.
   btn.addEventListener('click', e => { if (isHapSw(e)) return; if (longFired) { longFired = false; return; } afterHap(e, () => tapPlus(id(), null, { size })); });
 }
 
-/* ---------- v11: Überblick + Ring ---------- */
+/* Überblick + Ring */
 const fmtNum1 = v => new Intl.NumberFormat(intlLocale(), { maximumFractionDigits: 1 }).format(v);
 function shortAgo(ms) { const m = Math.floor(Math.max(0, ms) / 6e4); if (m < 1) return null; if (m < 60) return t('durMin', { n: m }); const h = Math.floor(m / 60); return h < 24 ? t('durHours', { n: h }) : daysText(Math.floor(h / 24)); }
 /** Ø pro Tag der letzten 28 Tage vor heute (ab dem ersten Eintrag), null ohne Vergleich */
@@ -4930,17 +4929,17 @@ function renderOverview(c, es, st, L, gp) {
   const good = isLimit(c) && (!last || gap >= 864e5); // „Tage ohne …“: lange Pause ist gut
   $('ovLine').innerHTML = `${esc(t('ovToday', { n: fv(st.today) }))} · ${esc(t('ovWeek', { n: fv(st.week) }))} · <span id="ovAgo"${good ? ' class="good"' : ''}>${esc(ago)}</span>`;
 }
-/* ---------- v11: letzte Einträge + Notiz-Chips (schnelles Korrigieren / Zählen mit Notiz) ---------- */
+/* letzte Einträge + Notiz-Chips (schnelles Korrigieren / Zählen mit Notiz) */
 function topNotes(es, k = 4) {
   const m = new Map();
   es.forEach((e, i) => { const n = (e.note || '').trim(); if (!n || n.length > 60) return; const key = n.toLocaleLowerCase(); const x = m.get(key) || { t: n, n: 0, last: 0 }; x.n++; x.last = i; x.t = n; m.set(key, x); });
   return [...m.values()].sort((a, b) => b.n - a.n || b.last - a.last).slice(0, k).map(x => x.t);
 }
-let recentOpen = null; // Version 3.5: Zähler-id, deren „Letzte Einträge“ aufgeklappt sind
+let recentOpen = null; // Zähler-id, deren „Letzte Einträge“ aufgeklappt sind
 function renderRecent(c, es) {
   const tm = isTime(c), step = stepOf(c), notes = tm || c.archived || isLocked(c) ? [] : topNotes(es);
   $('recentCard').hidden = !es.length;
-  // Version 3.5: neueste zuerst (nach Zeitpunkt), 3 sichtbar + „Alle n Einträge anzeigen“ klappt die ganze Liste hier auf
+  // neueste zuerst (nach Zeitpunkt), 3 sichtbar + „Alle n Einträge anzeigen“ klappt die ganze Liste hier auf
   const open = recentOpen === c.id && es.length > 3, more = $('recentMore');
   more.hidden = es.length <= 3; more.textContent = t(open ? 'recentLess' : 'recentAll', { n: es.length }); more.setAttribute('aria-expanded', String(open));
   more.onclick = () => { recentOpen = open ? null : c.id; render(); if (open) $('recentCard').scrollIntoView({ block: 'nearest' }); };
@@ -4950,12 +4949,12 @@ function renderRecent(c, es) {
       + `${tm ? `<span class="ra">${esc(fmtDur(a))}</span>` : a !== 1 ? `<span class="ra${a < 0 ? ' neg' : ''}">${esc(fmtAmt(a))}</span>` : ''}<span class="rchev" aria-hidden="true">›</span></button></div></li>`; }).join('');
   $('recentList').querySelectorAll('[data-rid]').forEach(b => { b.onclick = () => editEntry(b.dataset.rid); });
   const ch = $('noteChips'); ch.hidden = !notes.length;
-  // Version 3.4: bei Getränken zählt der Chip in der Größe, die zuletzt mit dieser Notiz benutzt wurde (sonst klein)
+  // bei Getränken zählt der Chip in der Größe, die zuletzt mit dieser Notiz benutzt wurde (sonst klein)
   const sz = sizesOf(c), chipSize = n => (sz ? lastSize(es, n) || 's' : null);
   ch.innerHTML = notes.map(n => `<button type="button" data-chip="${esc(n)}"${sz ? ` data-size="${chipSize(n)}"` : ''} aria-label="${esc(t('chipAria', { n: step, t: n }))}${sz ? ` (${esc(sizeName(chipSize(n)))})` : ''}">+${step} ${esc(n)}${sz ? ` <small class="chip-sz">${esc(sizeName(chipSize(n)))}</small>` : ''}${HAP}</button>`).join('');
   ch.querySelectorAll('[data-chip]').forEach(b => { b.onclick = e => { if (!isHapSw(e)) afterHap(e, () => tapPlus(c.id, null, { text: b.dataset.chip, size: b.dataset.size || null })); }; });
 }
-/* ---------- v11: Jahres-Raster (letzte 12 Monate) + teilbares Bild ---------- */
+/* Jahres-Raster (letzte 12 Monate) + teilbares Bild */
 const ymdOf = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 function yearData(c, es, L) {
   const today = startOfDay(new Date()), from = startOfWeek(new Date(today.getFullYear(), today.getMonth(), today.getDate() - 364));
@@ -4974,13 +4973,13 @@ function renderYear(c, es, L) {
     const d = y.dayAt(k), col = Math.floor(k / 7), row = k % 7, v = y.vals[k], l = y.lvl(v);
     if (row === 0 && d.getDate() <= 7 && col < y.cols - 1) out += `<text x="${col * P}" y="6">${esc(mf.format(d).replace('.', ''))}</text>`;
     const cls = !l && y.limit && d >= y.created ? 'ylg' : 'yl' + l;
-    const sel = chartSel && chartSel.cid === c.id && chartSel.kind === 'yday' && chartSel.s === +d; // Version 3.3: angetipptes Feld
+    const sel = chartSel && chartSel.cid === c.id && chartSel.kind === 'yday' && chartSel.s === +d; // angetipptes Feld
     out += `<rect x="${col * P}" y="${top + row * P}" width="6" height="6" rx="1.6" class="${cls}${sel ? ' ysel' : ''}" data-d="${ymdOf(d)}" data-n="${v}"/>`;
   }
   const g = $('yearGrid'); g.setAttribute('viewBox', `0 0 ${y.cols * P - 1.5} ${top + 7 * P - 1.5}`); g.innerHTML = out;
   g.setAttribute('aria-label', t('yearAria', { n: y.active }));
 }
-/* ---------- Version 3.3: Balken / Jahres-Raster antippen → Blatt mit den Einträgen dieses Tages (Woche/Monat: nach Tagen gruppiert) ---------- */
+/* ---------- Balken / Jahres-Raster antippen → Blatt mit den Einträgen dieses Tages (Woche/Monat: nach Tagen gruppiert) */
 let chartSel = null; // { cid, kind: 'day'|'week'|'month'|'yday', s } – markierter Balken / markiertes Feld, solange das Blatt offen ist
 let dayView = null;  // offenes Tagesblatt { refresh }
 const longDay = d => new Intl.DateTimeFormat(intlLocale(), { weekday: 'long', day: 'numeric', month: 'long', ...(d.getFullYear() !== new Date().getFullYear() ? { year: 'numeric' } : {}) }).format(d);
@@ -5088,7 +5087,7 @@ async function shareYear(c) {
   const a = document.createElement('a'), u = URL.createObjectURL(file); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
   toast(t('yearSaved')); return 'download';
 }
-/* ---------- v11: Feier (Ziel erreicht, neuer Rekord, Limit gehalten) – je Anlass nur einmal ---------- */
+/* Feier (Ziel erreicht, neuer Rekord, Limit gehalten) – je Anlass nur einmal */
 const FEIER_KEY = 'zaehler-feier';
 const feierSeen = () => { try { const a = JSON.parse(lsGet(FEIER_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
 function feierOnce(key) { const a = feierSeen(); if (a.includes(key)) return false; a.push(key); lsSet(FEIER_KEY, JSON.stringify(a.slice(-300))); return true; }
@@ -5133,7 +5132,7 @@ function confetti(color) {
   requestAnimationFrame(step);
 }
 
-/* ---------- v7: Anordnen ---------- */
+/* Anordnen */
 let arranging = false;
 function setOrder(ids) { ids.forEach((id, i) => { const c = counter(id); if (c) c.order = i; }); save(); }
 /** Mit Kategorien wird innerhalb der Gruppe sortiert; die Plätze der anderen Zähler bleiben unverändert. */
@@ -5152,7 +5151,7 @@ function bindDrag(handle, tile) {
     e.preventDefault(); try { handle.setPointerCapture(e.pointerId); } catch (x) {}
     tile.classList.add('dragging');
     const list = tile.parentElement; // Gruppe: nur innerhalb der eigenen Kategorie verschieben
-    let y = e.clientY, raf = 0; // v10: Positionen höchstens einmal pro Bild messen
+    let y = e.clientY, raf = 0; // Positionen höchstens einmal pro Bild messen
     const place = () => {
       raf = 0;
       const others = [...list.children].filter(x => x !== tile);
@@ -5177,12 +5176,12 @@ function bindDrag(handle, tile) {
 }
 async function tapPlus(cid, tileEl, opts = {}) {
   const c = counter(cid); if (!c) return;
-  if (lockBlock(c)) return; // Version 3b: gesperrt – kein +1, kein Timer, keine Notiz
+  if (lockBlock(c)) return; // gesperrt – kein +1, kein Timer, keine Notiz
   if (isTime(c)) return toggleTimer(cid);
   if (c.archived) return;
-  const a = stepOf(c); // v11: nur noch große Taste / Kachel-Taste (Schritt ≥ 1); Korrekturen über Historie, Rückgängig oder Nachtragen
+  const a = stepOf(c); // nur noch große Taste / Kachel-Taste (Schritt ≥ 1); Korrekturen über Historie, Rückgängig oder Nachtragen
   const es0 = entriesOf(cid), gp0 = goalProgress(c, es0), sk0 = streaks(c, es0);
-  const sz = sizesOf(c), size = sz ? (opts.size === 's' || opts.size === 'l' ? opts.size : lastSize(es0) || 's') : null; // Version 3.4
+  const sz = sizesOf(c), size = sz ? (opts.size === 's' || opts.size === 'l' ? opts.size : lastSize(es0) || 's') : null;
   const e = addEntry(cid, { ...(a !== 1 ? { amount: a } : {}), ...(opts.text ? { note: opts.text } : {}), ...(size ? { size, vol: sz[size] } : {}) }); buzz();
   const es = entriesOf(cid), r = roundInfo(c, es), isLast = es[es.length - 1] === e;
   render();
@@ -5224,10 +5223,10 @@ async function noteFor(eid) {
 async function editEntry(eid, isNew = false, cid = null, at = null) {
   const e = isNew ? { timestamp: isoNow(at || new Date()), note: '' } : db.entries.find(x => x.id === eid); if (!e) return;
   const c = counter(isNew ? cid : e.counterId); if (!c) return;
-  if (lockBlock(c)) return; // Version 3b
+  if (lockBlock(c)) return;
   const tm = isTime(c), d = new Date(e.timestamp), a0 = isNew ? (tm ? 0 : stepOf(c)) : amt(e);
   const oh = Math.floor(a0 / 3600), om = Math.floor(a0 % 3600 / 60); let ph = null;
-  // Version 3.4: Größe ändern (Liter: bleibt bei gleicher Größe der festgehaltene Wert, sonst die aktuelle Größe des Zählers)
+  // Größe ändern (Liter: bleibt bei gleicher Größe der festgehaltene Wert, sonst die aktuelle Größe des Zählers)
   const sz = sizesOf(c), size0 = isNew ? (sz ? lastSize(entriesOf(c.id)) || 's' : null) : (e.size === 's' || e.size === 'l' ? e.size : null);
   const volFor = k => (!isNew && e.size === k && isVol(e.vol) ? e.vol : sz ? sz[k] : null);
   const v = await openSheet(`<h2>${esc(t(isNew ? 'backdateTitle' : 'editEntryTitle'))}</h2>
@@ -5272,7 +5271,7 @@ async function editEntry(eid, isNew = false, cid = null, at = null) {
     const ok = await applyPhoto(n, v.photo); save(); render(); if (ok) toast(t('backdated')); return n;
   }
   e.timestamp = v.ts; if (v.note) e.note = v.note; else delete e.note; delete e.dateOnly;
-  if (v.size && v.size !== e.size) { const nv = volFor(v.size); e.size = v.size; e.vol = nv; if (!isVol(e.vol)) delete e.vol; } // Version 3.4
+  if (v.size && v.size !== e.size) { const nv = volFor(v.size); e.size = v.size; e.vol = nv; if (!isVol(e.vol)) delete e.vol; }
   if (tm) { e.duration = v.duration; delete e.amount; }
   else if (v.amount !== 1) e.amount = v.amount; else delete e.amount;
   if (isPrice(v.price)) e.price = v.price; else delete e.price;
@@ -5297,12 +5296,12 @@ async function undoLast(cid) {
 
 async function editCounter(cid = null) {
   const c = cid ? counter(cid) : null;
-  if (c && isLocked(c)) return lockSheet(cid); // Version 3b: gesperrt – erst entsperren
+  if (c && isLocked(c)) return lockSheet(cid); // gesperrt – erst entsperren
   const cur = c ? { ...c } : { id: uuid(), name: '', emoji: '🔢', color: COLORS[5], roundSize: null, askNote: false };
   let type = isTime(cur) ? 'time' : 'count';
   const g0 = sanitizeGoal(cur.goal), r0 = sanitizeReminder(cur.reminder);
   const remDays = new Set(r0 ? r0.days : [1, 2, 3, 4, 5, 6, 7]);
-  // Version 3.4: Getränk mit Größen. Bestehende Zähler ändern sich nie von selbst – einmaliger Hinweis bei getränkeartigen Namen
+  // Getränk mit Größen. Bestehende Zähler ändern sich nie von selbst – einmaliger Hinweis bei getränkeartigen Namen
   const sz0 = sanitizeSizes(cur.sizes), szDef = sz0 || drinkDefaults(cur.name);
   const v = await openSheet(`<h2>${esc(t(c ? 'editCounterTitle' : 'newCounterTitle'))}</h2>
     ${c ? '' : `<div class="field"><span class="lbl">${esc(t('tplTitle'))}</span><div class="tpl-grid" id="fTpl">
@@ -5375,20 +5374,20 @@ async function editCounter(cid = null) {
       ei.addEventListener('focus', () => setTimeout(() => { try { ei.select(); } catch (x) {} }, 0));
       ei.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); ei.blur(); } });
       box.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => { emojiVal = b.dataset.pick; ei.value = emojiVal; });
-      // v7c: Art Anzahl/Zeit – bei Zeit keine Runden/Schritte, Ziel in Minuten, Preis pro Stunde
+      // Art Anzahl/Zeit – bei Zeit keine Runden/Schritte, Ziel in Minuten, Preis pro Stunde
       const syncType = () => { const tm = type === 'time';
         box.querySelector('#fRoundWrap').hidden = tm; box.querySelector('#fStepWrap').hidden = tm; box.querySelector('#fTwo').classList.toggle('one', tm);
         box.querySelector('#fPriceLbl').textContent = t(tm ? 'fieldPriceHour' : 'fieldPrice');
         box.querySelector('#fStepHelp').textContent = tm ? t('priceHelpHour') : `${t('stepHelp')} ${t('priceHelp')}`;
         box.querySelector('#fGoalLbl').textContent = t(tm ? 'goalMinutes' : 'fieldGoal');
         box.querySelector('#fNoteLbl').textContent = t(tm ? 'askNoteTime' : 'askNote');
-        box.querySelector('#fSizeWrap').hidden = tm; // Version 3.4: Größen nur bei Anzahl-Zählern
+        box.querySelector('#fSizeWrap').hidden = tm; // Größen nur bei Anzahl-Zählern
         box.querySelectorAll('[data-type]').forEach(b => { b.classList.toggle('on', b.dataset.type === type); b.setAttribute('aria-pressed', b.dataset.type === type); }); };
       box.querySelectorAll('[data-type]').forEach(b => b.onclick = () => { type = b.dataset.type;
         if (type === 'time' && emojiVal === '🔢') { emojiVal = '⏱️'; ei.value = emojiVal; } else if (type === 'count' && emojiVal === '⏱️') { emojiVal = '🔢'; ei.value = emojiVal; }
         syncType(); });
       syncType();
-      // Version 3.4: Größen ein/aus; neue Zähler: bei Getränke-Namen automatisch vorgeschlagen (solange nicht selbst umgeschaltet)
+      // Größen ein/aus; neue Zähler: bei Getränke-Namen automatisch vorgeschlagen (solange nicht selbst umgeschaltet)
       const szBox = box.querySelector('#fSizes'), szVols = box.querySelector('#fSizeVols'), vS = box.querySelector('#fVolS'), vL = box.querySelector('#fVolL');
       let szTouched = !!c, volTouched = !!sz0;
       const setSz = (on, def) => { szBox.checked = on; szVols.hidden = !on; if (def && !volTouched) { vS.value = volInput(def.s); vL.value = volInput(def.l); } };
@@ -5436,7 +5435,7 @@ async function editCounter(cid = null) {
         let cat = box.querySelector('#fCat').value.trim().slice(0, 30);
         const same = categories().find(k => k.localeCompare(cat, undefined, { sensitivity: 'base' }) === 0); if (cat && same) cat = same; // „sport“ -> „Sport“
         const rr = readReminder(); if (!rr.ok) { err(rr.msg); return; }
-        let sizes = null; // Version 3.4
+        let sizes = null;
         if (!tmS && box.querySelector('#fSizes').checked) { const a = parseVol(box.querySelector('#fVolS').value), b = parseVol(box.querySelector('#fVolL').value);
           if (a == null || b == null) { err(t('errVol')); box.querySelector(a == null ? '#fVolS' : '#fVolL').focus(); return; } sizes = { s: a, l: b }; }
         closeSheet({ name, emoji, color, sizes, roundSize: n, askNote: box.querySelector('#fNote').checked,
@@ -5445,7 +5444,7 @@ async function editCounter(cid = null) {
           reset: RESETS.includes(box.querySelector('#fReset').value) ? box.querySelector('#fReset').value : null,
           locked: box.querySelector('#fLock').checked || null, hidden: ({ invisible: true, blur: 'blur' })[box.querySelector('#fHide').value] || null });
       };
-      // Version 3b: Vorlagen füllen das Formular (alles bleibt änderbar); „Leer starten“ setzt zurück
+      // Vorlagen füllen das Formular (alles bleibt änderbar); „Leer starten“ setzt zurück
       const tplBox = box.querySelector('#fTpl');
       if (tplBox) tplBox.querySelectorAll('[data-tpl]').forEach(b => b.onclick = () => {
         const x = TEMPLATES.find(y => y.k === b.dataset.tpl) || null, set = (sel, val) => { box.querySelector(sel).value = val; };
@@ -5455,7 +5454,7 @@ async function editCounter(cid = null) {
         set('#fRound', x && x.roundSize ? x.roundSize : ''); set('#fStep', x && x.step > 1 ? x.step : '');
         set('#fGoal', x && x.goal ? x.goal.amount : ''); set('#fGoalPer', x && x.goal ? x.goal.period : 'day'); set('#fGoalType', x && x.goalType === 'limit' ? 'limit' : 'more');
         set('#fReset', x && x.reset ? x.reset : '');
-        box.__setSz(x); // Version 3.4: Wasser/Kaffee/Bier mit Größen
+        box.__setSz(x); // Wasser/Kaffee/Bier mit Größen
         tplBox.querySelectorAll('[data-tpl]').forEach(y => y.classList.toggle('on', y === b));
         box.querySelector('#fTplMsg').textContent = x ? t('tplApplied', { name: t('tpl_' + x.k) }) : ''; clrErr();
       });
@@ -5467,10 +5466,10 @@ async function editCounter(cid = null) {
     else { render(); toast(t('toastRestored', { name: c.name })); }
     return;
   }
-  if (v === 'del') { deleteCounterNow(cid); return; } // v9: wie beim Wischen – sofort löschen, mit Rückgängig (inkl. Fotos)
+  if (v === 'del') { deleteCounterNow(cid); return; } // wie beim Wischen – sofort löschen, mit Rückgängig (inkl. Fotos)
   if (!v || typeof v !== 'object') return;
-  // Version 3.1: zum ersten Verstecken einmalig einen Code festlegen (abgebrochen → nicht versteckt)
-  // Version 3.2: Vergleich mit dem aktuellen Stand in db (frisch per id), nicht mit dem beim Öffnen gemerkten Objekt
+  // zum ersten Verstecken einmalig einen Code festlegen (abgebrochen → nicht versteckt)
+  // Vergleich mit dem aktuellen Stand in db (frisch per id), nicht mit dem beim Öffnen gemerkten Objekt
   let noPin = false; const old = c ? counter(cur.id) : null, oldHide = old ? old.hidden : undefined;
   const newly = !!v.hidden && !isHidden(old);
   if (newly && !hasPin() && !(await pinIntro())) { v.hidden = oldHide || null; noPin = true; }
@@ -5482,7 +5481,7 @@ async function editCounter(cid = null) {
 /* ---------- Export / Import / Text ---------- */
 function backupObject(photos = []) {
   const o = { format: 'zaehler-backup', version: VERSION, exportedAt: isoNow(), counters: db.counters, entries: db.entries };
-  if (photos.length) o.photos = photos; // v7c: Fotos als base64 (JPEG) – nur wenn vorhanden
+  if (photos.length) o.photos = photos; // Fotos als base64 (JPEG) – nur wenn vorhanden
   return o;
 }
 /* ---------- Backup-Erinnerung (Geräte-Einstellungen, nicht Teil der Nutzerdaten/des Backups) ---------- */
@@ -5513,7 +5512,7 @@ function updateBanner() {
 const lastBackupText = () => { const d = lastBackup(); return d ? `${relDay(d)}, ${fmtTime(d)}` : t('never'); };
 /** Backup teilen (iPhone: „In Dateien sichern“ → iCloud Drive), sonst Download. Ergebnis: 'shared' | 'downloaded' | 'aborted' */
 async function exportJson() {
-  if (hasPin() && !privOpen && !(await privUnlock(t('exportLocked'), false))) return 'aborted'; // Version 3.1: Backup enthält alles – nur mit Code
+  if (hasPin() && !privOpen && !(await privUnlock(t('exportLocked'), false))) return 'aborted'; // Backup enthält alles – nur mit Code
   const refs = new Set(db.entries.map(e => e.photo).filter(Boolean));
   let photos = backupPhotosSync();
   if (photos.length < refs.size) { await preparePhotos(); photos = backupPhotosSync(); } // nur falls der Vorrat noch nicht bereit war
@@ -5543,9 +5542,9 @@ function validateBackup(o) {
       color: /^#[0-9a-f]{6}$/i.test(c.color) ? c.color : COLORS[5], roundSize: rs >= 2 ? rs : null, askNote: !!c.askNote,
       order: Number.isFinite(c.order) ? c.order : 0, createdAt: typeof c.createdAt === 'string' ? c.createdAt : isoNow() };
     for (const k of ['goal', 'reminder', 'step', 'category', 'price', 'archived', 'runningSince', 'reset', 'locked', 'hidden', 'sizes']) delete x[k];
-    if (sanitizeSizes(c.sizes)) x.sizes = sanitizeSizes(c.sizes); // Version 3.4
+    if (sanitizeSizes(c.sizes)) x.sizes = sanitizeSizes(c.sizes);
     if (c.archived === true) x.archived = true;
-    if (RESETS.includes(c.reset)) x.reset = c.reset; if (c.locked === true) x.locked = true; if (c.hidden === true || c.hidden === 'blur') x.hidden = c.hidden; // Version 3b/3.1
+    if (RESETS.includes(c.reset)) x.reset = c.reset; if (c.locked === true) x.locked = true; if (c.hidden === true || c.hidden === 'blur') x.hidden = c.hidden;
     if (c.type === 'time' && typeof c.runningSince === 'string' && !isNaN(new Date(c.runningSince))) x.runningSince = isoNow(new Date(c.runningSince));
     if (sanitizeGoal(c.goal)) x.goal = sanitizeGoal(c.goal);
     if (sanitizeReminder(c.reminder)) x.reminder = sanitizeReminder(c.reminder);
@@ -5558,14 +5557,14 @@ function validateBackup(o) {
   const entries = o.entries.filter(e => e && typeof e.id === 'string' && ids.has(e.counterId) && !isNaN(new Date(e.timestamp))).map(e => {
     const x = { ...e, id: e.id, counterId: e.counterId, timestamp: isoNow(new Date(e.timestamp)) };
     for (const k of ['note', 'dateOnly', 'amount', 'price', 'duration', 'photo', 'size', 'vol']) delete x[k];
-    if (e.size === 's' || e.size === 'l') x.size = e.size; if (isVol(e.vol)) x.vol = e.vol; // Version 3.4
+    if (e.size === 's' || e.size === 'l') x.size = e.size; if (isVol(e.vol)) x.vol = e.vol;
     if (validDuration(e.duration)) x.duration = e.duration;
     if (typeof e.photo === 'string' && e.photo && e.photo.length <= 80) x.photo = e.photo;
     if (typeof e.note === 'string' && e.note.trim()) x.note = e.note.trim(); if (e.dateOnly) x.dateOnly = true;
     if (validAmount(e.amount) && e.amount !== 1) x.amount = e.amount; if (isPrice(e.price)) x.price = e.price;
     return x;
   });
-  // v7c: Fotos (base64) – nur die, auf die ein Eintrag verweist
+  // Fotos (base64) – nur die, auf die ein Eintrag verweist
   const refs = new Set(entries.map(e => e.photo).filter(Boolean));
   const photos = Array.isArray(o.photos) ? o.photos.filter(ph => ph && typeof ph.id === 'string' && refs.has(ph.id) && typeof ph.data === 'string'
     && /^image\/[\w.+-]+$/.test(ph.type) && /^[A-Za-z0-9+/=\s]+$/.test(ph.data)) : [];
@@ -5581,7 +5580,7 @@ async function importJson(file) {
     <div class="row"><button class="btn" type="button" data-v="merge" id="impMerge">${esc(t('merge'))}</button><button class="btn danger" type="button" data-v="replace" id="impReplace">${esc(t('replace'))}</button></div>
     <div class="row"><button class="btn" type="button" data-v="no">${esc(t('cancel'))}</button></div>`);
   if (v !== 'replace' && v !== 'merge') return;
-  // v7c: Fotos zuerst in IndexedDB schreiben; was nicht passt (Speicher voll), verliert nur den Verweis
+  // Fotos zuerst in IndexedDB schreiben; was nicht passt (Speicher voll), verliert nur den Verweis
   const failed = new Set();
   if (v === 'replace') { try { await photoClear(); } catch (e) {} photoUrls.forEach(u => URL.revokeObjectURL(u)); photoUrls.clear(); [...photoThumbs.keys()].forEach(forgetThumb); photoB64.clear(); }
   for (const ph of data.photos) {
@@ -5619,7 +5618,7 @@ async function copyText(txt) {
   if (ok) toast(t('copied'));
   else openSheet(`<h2>${esc(t('textTitle'))}</h2><div class="field"><textarea readonly style="min-height:240px">${esc(txt)}</textarea></div><div class="row"><button class="btn" data-v="no" type="button">${esc(t('close'))}</button></div>`);
 }
-/* v9: Daten-Menü im iOS-26-Stil – Glas-Segmente, gruppierte Liste mit farbigen Symbolen */
+/* Daten-Menü im iOS-26-Stil – Glas-Segmente, gruppierte Liste mit farbigen Symbolen */
 const mLbl = s => String(s).replace(/^[^\p{L}\p{N}]+\s+/u, ''); // führendes Emoji weg (Symbol kommt als Kachel)
 const MICO = {
   haptic: ['#ff2d55', '<rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 8v8M19.5 8v8"/>'],
@@ -5646,7 +5645,7 @@ const mSeg = (id, items, aria) => { const i = Math.max(0, items.findIndex(x => x
     + items.map(x => `<button class="gseg-b${x.on ? ' on' : ''}" type="button"${x.v ? ` data-v="${x.v}"` : ''} ${x.attr} aria-pressed="${!!x.on}"${x.aria ? ` aria-label="${esc(x.aria)}"` : ''}>${esc(x.label)}</button>`).join('') + '</div>'; };
 let menuFrom = null;
 async function menu(st = 0, from = null) {
-  setTimeout(async () => { // v7c: Speicher der Fotos und ungefähre Backup-Größe
+  setTimeout(async () => { // Speicher der Fotos und ungefähre Backup-Größe
     await photoGc(); const ps = await photoStats(), m = $('mPhotos'), b = $('mBackupSize'); if (!m || !b) return;
     m.textContent = ps.n ? t('photosUsed', { n: t('photosCount', { n: ps.n }), s: fmtBytes(ps.bytes) }) : t('photosNone');
     const size = new Blob([JSON.stringify(backupObject(), null, 2)]).size + ps.b64;
@@ -5661,7 +5660,7 @@ async function menu(st = 0, from = null) {
     <div class="m-h">${esc(t('appearance'))}</div>
     ${mSeg('mThemes', ['auto', 'light', 'dark'].map(m => ({ attr: `data-theme-v="${m}"`, label: t('theme' + m[0].toUpperCase() + m.slice(1)), on: m === themeMode() })), t('appearance'))}
     <p class="m-foot">${esc(t('themeHelp'))}</p>
-    <!-- Version 3.9: Backup direkt unter Darstellung (Hannes) -->
+    <!-- Backup direkt unter Darstellung (Hannes) -->
     <div class="m-h">${esc(t('backupSection'))}</div>
     <div class="m-card" id="mBackup">
       <button class="m-cta" type="button" data-v="export" id="mExport" aria-label="${esc(mLbl(t('mExport')))}">${mSvg('<path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M8 10.5H6.5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H16"/>')}<span>${esc(t('backupNow'))}</span></button>
@@ -5784,7 +5783,7 @@ async function onboarding() {
   render();
 }
 
-/* ---------- v7b: Darstellung (Gerät, nicht im Backup): auto = iPhone-Einstellung ---------- */
+/* Darstellung (Gerät, nicht im Backup): auto = iPhone-Einstellung */
 const THEME_KEY = 'zaehler-theme', THEME_BG = { light: '#f2f2f7', dark: '#000000' };
 const themeMode = () => (['light', 'dark'].includes(lsGet(THEME_KEY)) ? lsGet(THEME_KEY) : 'auto');
 function applyTheme() {
@@ -5839,7 +5838,6 @@ if (/[?&]update=/.test(location.search)) history.replaceState(null, '', location
 
 /* ---------- Verdrahtung ---------- */
 $('newBtn').onclick = () => editCounter();
-// v7c
 $('archiveBtn').onclick = () => archiveList();
 $('unarchBtn').onclick = () => { const c = counter(currentId()); if (!c || lockBlock(c)) return; setArchived(c.id, false); render(); toast(t('toastRestored', { name: c.name })); };
 $('rvBack').onclick = () => goHome();
@@ -5858,7 +5856,7 @@ bindPlus($('dPlus'), null); bindPlus($('dPlusS'), null, $('dPlusS'), 's'); bindP
 $('arrangeBtn').onclick = () => { arranging = !arranging; render(); };
 $('chips').addEventListener('click', e => { const b = e.target.closest('[data-filter]'); if (!b) return; lsSet(FILTER_KEY, b.dataset.filter); renderHome(); });
 $('chartWhat').addEventListener('click', e => { const b = e.target.closest('[data-what]'); if (!b) return; lsSet(CHART_WHAT_KEY, b.dataset.what); const c = counter(currentId()); if (c) renderChart(c, entriesOf(c.id)); });
-// Version 3.3: Balken antippen (ganze Spalte) / per Tastatur; Jahres-Raster: nächstes Feld zum Fingerpunkt (Felder sind sehr klein)
+// Balken antippen (ganze Spalte) / per Tastatur; Jahres-Raster: nächstes Feld zum Fingerpunkt (Felder sind sehr klein)
 $('chart').addEventListener('click', e => { const g = e.target.closest && e.target.closest('.bar-g'); if (g) openBar(g); });
 $('chart').addEventListener('keydown', e => { if (e.key !== 'Enter' && e.key !== ' ') return; const g = e.target.closest && e.target.closest('.bar-g'); if (g) { e.preventDefault(); openBar(g); } });
 $('yearGrid').addEventListener('click', e => {
@@ -5875,13 +5873,13 @@ $('undoBtn').onclick = () => undoLast(currentId());
 $('yearShare').onclick = () => { const c = counter(currentId()); if (c) shareYear(c); };
 $('backdateBtn').onclick = () => editEntry(null, true, currentId());
 $('copyOneBtn').onclick = () => { const c = counter(currentId()); if (c) copyText(counterText(c)); };
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { if (lsGet(KEY) !== dbRaw) db = load(); render(); swUpdate(); } }); // Version 3.2: db nur bei echter Änderung ersetzen
-// Version 3.1: Versteck-Modus wieder zu, sobald die App in den Hintergrund geht oder 5 Min. nichts getippt wurde
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { if (lsGet(KEY) !== dbRaw) db = load(); render(); swUpdate(); } }); // db nur bei echter Änderung ersetzen
+// Versteck-Modus wieder zu, sobald die App in den Hintergrund geht oder 5 Min. nichts getippt wurde
 document.addEventListener('visibilitychange', () => { if (document.hidden) privLock(true); });
 window.addEventListener('pagehide', () => privLock(true));
 ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, () => { privAct = Date.now(); }, { capture: true, passive: true }));
 setInterval(privCheck, 15000);
-// v10: Minuten-Aktualisierung nie mitten im Scrollen/Wischen – wartet, bis 1,5 s Ruhe ist
+// Minuten-Aktualisierung nie mitten im Scrollen/Wischen – wartet, bis 1,5 s Ruhe ist
 function minuteRender() {
   if (document.hidden || $('sheet').classList.contains('show')) return;
   if (pull || swOpen || performance.now() - lastInteract < 1500) { setTimeout(minuteRender, 1600); return; }
@@ -5895,7 +5893,7 @@ applyStatic();
 render();
 if (!db.settings.onboarded) onboarding();
 setupServiceWorker();
-setTimeout(() => { photoGc().then(preparePhotos); }, 1500); // v7c: verwaiste Fotos aufräumen, Backup vorbereiten
+setTimeout(() => { photoGc().then(preparePhotos); }, 1500); // verwaiste Fotos aufräumen, Backup vorbereiten
 window.__zaehler = { fx, feierLog, yearData, yearCanvas, shareYear, topNotes, isLimit, goalProgress, get db() { return db; }, get lang() { return lang; }, setLang, I18N, LANGS, lastEmoji, lastEmojiRegex, build: APP_BUILD, version: APP_VERSION, photoPut, deleteEntryNow, habitStrength, dueInfo, roundInfo, validateBackup, backupObject, TEMPLATES, render: () => render(), hideOf, veiled, get privOpen() { return privOpen; }, privLock, privCheck, hasPin, PRIV_KEY, PIN_ITER, t, counter, entriesOf, stats, buildIcs, ledger, streaks, costStats, parsePrice, themeMode,
   fmtDur, fmtClock, norm, yearReview, photoAll, photoGet, photoGc, photoStats, compressImage, backupPhotosSync, preparePhotos }; // für Tests
 })();
